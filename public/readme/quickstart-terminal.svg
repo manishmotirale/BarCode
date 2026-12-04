@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="BARCODE animated Quick Start terminal installing dependencies, configuring optional AI key, launching Next.js on localhost:3000, and fading in a live Studio preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#100A22"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140F27"/>
+      <stop offset="100%" stop-color="#080512"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Staged typing clip paths across 14s loop -->
+    <clipPath id="cmd1"><rect x="40" y="72" width="0" height="28"><animate attributeName="width" values="0;380;380;0" keyTimes="0;0.12;0.94;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="out1"><rect x="40" y="102" width="0" height="54"><animate attributeName="width" values="0;0;640;640;0" keyTimes="0;0.14;0.26;0.94;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="cmd2"><rect x="40" y="164" width="0" height="52"><animate attributeName="width" values="0;0;640;640;0" keyTimes="0;0.30;0.42;0.94;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="cmd3"><rect x="40" y="226" width="0" height="28"><animate attributeName="width" values="0;0;420;420;0" keyTimes="0;0.46;0.56;0.94;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="out3"><rect x="40" y="256" width="0" height="118"><animate attributeName="width" values="0;0;660;660;0" keyTimes="0;0.58;0.68;0.94;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <style>
+    .caret { animation: blink 0.75s steps(1) infinite; }
+    .preview-live { animation: fadeLive 14s ease-in-out infinite; }
+    .vinyl { animation: spin 6s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .eq1 { animation: eq 0.7s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq2 { animation: eq 0.6s ease-in-out 0.15s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq3 { animation: eq 0.8s ease-in-out 0.3s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq4 { animation: eq 0.65s ease-in-out 0.45s infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes fadeLive { 0%,45% { opacity: 0.68; } 60%,95% { opacity: 1; } 100% { opacity: 0.68; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.28); } 50% { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Left: macOS Terminal Window (x=30, w=726) -->
+  <g transform="translate(30, 26)">
+    <rect width="726" height="368" rx="18" fill="url(#termBg)" stroke="#C8FF00" stroke-opacity="0.4" stroke-width="1.4"/>
+    <rect width="726" height="38" rx="18" fill="#1A1432"/>
+    <rect y="20" width="726" height="18" fill="#1A1432"/>
+    <line x1="0" y1="38" x2="726" y2="38" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="22" cy="19" r="5.5" fill="#FF5F56"/>
+    <circle cx="40" cy="19" r="5.5" fill="#FFBD2E"/>
+    <circle cx="58" cy="19" r="5.5" fill="#27C93F"/>
+    <text x="363" y="23" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5">zsh — barcode-studio</text>
+
+    <!-- Terminal Lines -->
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5">
+      <!-- 1. npm install -->
+      <g clip-path="url(#cmd1)">
+        <text x="44" y="92" fill="#C8FF00" font-weight="800">$ <tspan fill="#F7F6FF">npm install</tspan></text>
+      </g>
+      <g clip-path="url(#out1)">
+        <rect x="44" y="106" width="220" height="8" rx="4" fill="#C8FF00"/>
+        <text x="278" y="114" fill="#6EE7B7" font-size="12">100%</text>
+        <text x="44" y="138" fill="#B4ADC9" font-size="12.5">added 312 packages in 4.1s · <tspan fill="#34D399">0 vulnerabilities</tspan></text>
+      </g>
+
+      <!-- 2. env setup -->
+      <g clip-path="url(#cmd2)">
+        <text x="44" y="182" fill="#C8FF00" font-weight="800">$ <tspan fill="#F7F6FF">cp .env.example .env.local</tspan></text>
+        <text x="44" y="206" fill="#766F8E" font-size="12"># Optional: add LLM_API_KEY (phonetics &amp; audio work out of the box!)</text>
+      </g>
+
+      <!-- 3. npm run dev -->
+      <g clip-path="url(#cmd3)">
+        <text x="44" y="246" fill="#C8FF00" font-weight="800">$ <tspan fill="#F7F6FF">npm run dev</tspan></text>
+      </g>
+      <g clip-path="url(#out3)">
+        <text x="44" y="276" fill="#F7F6FF" font-weight="800">▲ Next.js 15.4.0 <tspan fill="#B4ADC9" font-weight="400">(App Router)</tspan></text>
+        <text x="44" y="300" fill="#00F0FF">- Local:   http://localhost:3000</text>
+        <text x="44" y="324" fill="#C8FF00" font-weight="800" filter="url(#glow)">✓ Ready in 1.1s — drop a song &amp; decode the bars!</text>
+        <rect x="44" y="338" width="9" height="16" rx="2" fill="#C8FF00" class="caret"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: Live Studio Launch Preview Card (x=778, w=392) -->
+  <g transform="translate(778, 26)">
+    <rect width="392" height="368" rx="18" fill="url(#termBg)" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect width="392" height="36" rx="18" fill="#191330"/>
+    <rect y="18" width="392" height="18" fill="#191330"/>
+    <line x1="0" y1="36" x2="392" y2="36" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="20" cy="18" r="4.5" fill="#C8FF00"/>
+    <text x="36" y="22" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="11">http://localhost:3000</text>
+
+    <g class="preview-live" transform="translate(24, 58)">
+      <!-- Mini BARCODE Logo -->
+      <text x="172" y="36" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="30" font-weight="900" letter-spacing="3">BAR<tspan fill="#C8FF00" filter="url(#glow)">CODE</tspan></text>
+      <text x="172" y="58" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">LIVE STUDIO READY</text>
+
+      <!-- Mini Spinning Vinyl -->
+      <g transform="translate(124, 78)">
+        <g class="vinyl">
+          <circle cx="48" cy="48" r="44" fill="#0B0718" stroke="#C8FF00" stroke-opacity="0.6" stroke-width="2"/>
+          <circle cx="48" cy="48" r="32" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+          <circle cx="48" cy="48" r="16" fill="#FF2E93"/>
+          <circle cx="48" cy="48" r="4.5" fill="#06040D"/>
+          <line x1="48" y1="8" x2="48" y2="20" stroke="#C8FF00" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- Mini Equalizer -->
+      <g transform="translate(128, 192)">
+        <rect x="0" y="4" width="12" height="32" rx="4" fill="#FF2E93" class="eq1"/>
+        <rect x="20" y="0" width="12" height="36" rx="4" fill="#C8FF00" class="eq2"/>
+        <rect x="40" y="6" width="12" height="30" rx="4" fill="#00F0FF" class="eq3"/>
+        <rect x="60" y="2" width="12" height="34" rx="4" fill="#A855F7" class="eq4"/>
+        <rect x="80" y="8" width="12" height="28" rx="4" fill="#C8FF00" class="eq1"/>
+      </g>
+
+      <!-- Status Pill -->
+      <rect x="34" y="248" width="276" height="38" rx="19" fill="#C8FF00" filter="url(#glow)"/>
+      <text x="172" y="272" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="13.5" font-weight="900">▶  Drop a Song · Decode Now</text>
+    </g>
+  </g>
+</svg>

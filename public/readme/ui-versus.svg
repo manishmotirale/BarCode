@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="BARCODE Artist Versus head-to-head comparison between KR$NA and Raftaar with mirrored metric bars and animated dual radar chart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#140928"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C1335" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0B0719" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="av1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/><stop offset="100%" stop-color="#C8FF00"/>
+    </linearGradient>
+    <linearGradient id="av2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2E93"/><stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .vs-bolt { animation: bolt 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .grow-l { animation: gl 5s cubic-bezier(0.22,1,0.36,1) infinite; transform-box: fill-box; transform-origin: right center; }
+    .grow-r { animation: gr 5s cubic-bezier(0.22,1,0.36,1) infinite; transform-box: fill-box; transform-origin: left center; }
+    .radar-a { animation: radA 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .radar-b { animation: radB 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes bolt { 0%,100% { transform: scale(1) rotate(-3deg); } 50% { transform: scale(1.12) rotate(3deg); } }
+    @keyframes gl { 0% { transform: scaleX(0.15); } 35%,88% { transform: scaleX(1); } 100% { transform: scaleX(0.15); } }
+    @keyframes gr { 0% { transform: scaleX(0.15); } 38%,88% { transform: scaleX(1); } 100% { transform: scaleX(0.15); } }
+    @keyframes radA { 0%,100% { transform: scale(0.95); opacity: 0.82; } 50% { transform: scale(1.04); opacity: 1; } }
+    @keyframes radB { 0%,100% { transform: scale(1.03); opacity: 0.78; } 50% { transform: scale(0.94); opacity: 0.96; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Deep-Link URL Pill -->
+  <g transform="translate(32, 20)">
+    <text x="0" y="28" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">Artist <tspan fill="#A855F7">Versus</tspan></text>
+    <rect x="756" y="4" width="380" height="34" rx="17" fill="#0B081B" stroke="#00F0FF" stroke-opacity="0.45"/>
+    <text x="946" y="25" text-anchor="middle" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5">/artists?artist=KR%24NA&amp;vs=Raftaar</text>
+  </g>
+
+  <!-- Upper Match-Up Banner -->
+  <g transform="translate(32, 70)">
+    <!-- Left Artist Card: KR$NA -->
+    <rect width="516" height="106" rx="18" fill="url(#glass)" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="58" cy="53" r="34" fill="url(#av1)"/>
+    <text x="58" y="62" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">K$</text>
+    <text x="110" y="44" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">KR$NA</text>
+    <text x="110" y="66" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Technical Lyricist · Multisyllabic Specialist</text>
+    <rect x="110" y="76" width="136" height="20" rx="10" fill="#00F0FF" fill-opacity="0.18"/>
+    <text x="178" y="90" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">OVERALL 93.4</text>
+
+    <!-- Pulsing VS Badge -->
+    <g transform="translate(534, 18)">
+      <g class="vs-bolt" filter="url(#glow)">
+        <circle cx="34" cy="35" r="32" fill="#0B0719" stroke="#C8FF00" stroke-width="2.4"/>
+        <text x="34" y="43" text-anchor="middle" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">VS</text>
+      </g>
+    </g>
+
+    <!-- Right Artist Card: RAFTAAR -->
+    <g transform="translate(620, 0)">
+      <rect width="516" height="106" rx="18" fill="url(#glass)" stroke="#FF2E93" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="458" cy="53" r="34" fill="url(#av2)"/>
+      <text x="458" y="62" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">RF</text>
+      <text x="406" y="44" text-anchor="end" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">RAFTAAR</text>
+      <text x="406" y="66" text-anchor="end" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="11.5">Flow Architect · Cadence &amp; Chopper Master</text>
+      <rect x="270" y="76" width="136" height="20" rx="10" fill="#FF2E93" fill-opacity="0.2"/>
+      <text x="338" y="90" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">OVERALL 91.2</text>
+    </g>
+  </g>
+
+  <!-- Lower Split: Left Mirrored Metric Bars (x=32, w=710) + Right Radar Chart (x=762, w=406) -->
+  <g transform="translate(32, 194)">
+    <rect width="710" height="282" rx="20" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="24" y="34" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">HEAD-TO-HEAD LYRIC INTELLIGENCE METRICS</text>
+
+    <!-- Row 1: Rhyme Density -->
+    <g transform="translate(24, 56)">
+      <text x="331" y="14" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">Rhyme Density</text>
+      <text x="0" y="14" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">88%</text>
+      <text x="662" y="14" text-anchor="end" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">81%</text>
+      <rect x="0" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="46" y="24" width="276" height="14" rx="7" fill="#00F0FF" class="grow-l" filter="url(#glow)"/>
+      <rect x="340" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="340" y="24" width="250" height="14" rx="7" fill="#FF2E93" class="grow-r"/>
+    </g>
+
+    <!-- Row 2: Multisyllabics -->
+    <g transform="translate(24, 110)">
+      <text x="331" y="14" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">Multisyllabics</text>
+      <text x="0" y="14" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">94</text>
+      <text x="662" y="14" text-anchor="end" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">85</text>
+      <rect x="0" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="24" y="24" width="298" height="14" rx="7" fill="#C8FF00" class="grow-l" filter="url(#glow)"/>
+      <rect x="340" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="340" y="24" width="262" height="14" rx="7" fill="#FF2E93" class="grow-r"/>
+    </g>
+
+    <!-- Row 3: Wordplay Score -->
+    <g transform="translate(24, 164)">
+      <text x="331" y="14" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">Wordplay Score</text>
+      <text x="0" y="14" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">96</text>
+      <text x="662" y="14" text-anchor="end" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">89</text>
+      <rect x="0" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="16" y="24" width="306" height="14" rx="7" fill="#00F0FF" class="grow-l" filter="url(#glow)"/>
+      <rect x="340" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="340" y="24" width="278" height="14" rx="7" fill="#FF2E93" class="grow-r"/>
+    </g>
+
+    <!-- Row 4: Syllables / Bar (Raftaar wins!) -->
+    <g transform="translate(24, 218)">
+      <text x="331" y="14" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">Syllables / Bar</text>
+      <text x="0" y="14" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">14.2</text>
+      <text x="662" y="14" text-anchor="end" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="900">15.1 ★</text>
+      <rect x="0" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="64" y="24" width="258" height="14" rx="7" fill="#00F0FF" class="grow-l"/>
+      <rect x="340" y="24" width="322" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="340" y="24" width="302" height="14" rx="7" fill="#FF2E93" class="grow-r" filter="url(#glow)"/>
+    </g>
+  </g>
+
+  <!-- Right Panel: Animated Dual Neon Radar Chart -->
+  <g transform="translate(762, 194)">
+    <rect width="406" height="282" rx="20" fill="url(#glass)" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="203" y="32" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">SKILL RADAR OVERLAY</text>
+
+    <!-- Hexagon Grid centred at (203, 152) -->
+    <g transform="translate(203, 152)" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1">
+      <polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45"/>
+      <polygon points="0,-60 52,-30 52,30 0,60 -52,30 -52,-30"/>
+      <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15"/>
+      <line x1="0" y1="-90" x2="0" y2="90"/>
+      <line x1="-78" y1="-45" x2="78" y2="45"/>
+      <line x1="78" y1="-45" x2="-78" y2="45"/>
+
+      <!-- KR$NA Cyan Polygon -->
+      <polygon points="0,-84 72,-36 58,36 0,66 -66,34 -72,-38" fill="#00F0FF" fill-opacity="0.22" stroke="#00F0FF" stroke-width="2.2" class="radar-a"/>
+      <!-- Raftaar Pink Polygon -->
+      <polygon points="0,-72 64,-42 74,40 0,82 -58,38 -62,-32" fill="#FF2E93" fill-opacity="0.22" stroke="#FF2E93" stroke-width="2.2" class="radar-b"/>
+    </g>
+
+    <!-- Axis Labels -->
+    <g font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#B4ADC9">
+      <text x="203" y="54" text-anchor="middle">WORDPLAY</text>
+      <text x="308" y="106">MULTIS</text>
+      <text x="308" y="204">SPEED</text>
+      <text x="203" y="262" text-anchor="middle">FLOW</text>
+      <text x="98" y="204" text-anchor="end">INTERNAL</text>
+      <text x="98" y="106" text-anchor="end">DENSITY</text>
+    </g>
+  </g>
+
+  <!-- Floating Dock with Versus Active -->
+  <g transform="translate(270, 492)">
+    <rect width="660" height="50" rx="25" fill="#140E28" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="54" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Studio</text>
+    <text x="146" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Shows</text>
+    <text x="236" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Vault</text>
+    <text x="326" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Game</text>
+    <rect x="368" y="6" width="94" height="38" rx="19" fill="#C8FF00"/>
+    <text x="415" y="30" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Versus</text>
+    <text x="506" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Cypher</text>
+    <text x="600" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Slang</text>
+  </g>
+</svg>

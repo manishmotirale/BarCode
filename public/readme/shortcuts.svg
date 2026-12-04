@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="BARCODE interactive keyboard shortcuts and touch gestures showcase with sequential glowing keycap presses and animated tap ripples">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#0F0B22"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1434" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0B0718" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="keyTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#271E47"/>
+      <stop offset="100%" stop-color="#140F29"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="limeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .kp1 { animation: press 10s ease-in-out 0.0s infinite; }
+    .kp2 { animation: press 10s ease-in-out 1.6s infinite; }
+    .kp3 { animation: press 10s ease-in-out 3.2s infinite; }
+    .kp4 { animation: press 10s ease-in-out 4.8s infinite; }
+    .kp5 { animation: press 10s ease-in-out 6.4s infinite; }
+    .kp6 { animation: press 10s ease-in-out 8.0s infinite; }
+    .t1 { animation: ts1 10s ease-in-out infinite; }
+    .t2 { animation: ts2 10s ease-in-out infinite; }
+    .t3 { animation: ts3 10s ease-in-out infinite; }
+    .t4 { animation: ts4 10s ease-in-out infinite; }
+    .t5 { animation: ts5 10s ease-in-out infinite; }
+    .rip { animation: ripOut 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .swipe { animation: swUp 2.4s ease-in-out infinite; }
+    @keyframes press {
+      0%,14%,100% { transform: translateY(0px); }
+      4%,10% { transform: translateY(4px); }
+    }
+    @keyframes ts1 { 0%,18% { opacity:1; } 20%,98% { opacity:0; } 100% { opacity:1; } }
+    @keyframes ts2 { 0%,19% { opacity:0; } 21%,38% { opacity:1; } 40%,100% { opacity:0; } }
+    @keyframes ts3 { 0%,39% { opacity:0; } 41%,58% { opacity:1; } 60%,100% { opacity:0; } }
+    @keyframes ts4 { 0%,59% { opacity:0; } 61%,78% { opacity:1; } 80%,100% { opacity:0; } }
+    @keyframes ts5 { 0%,79% { opacity:0; } 81%,98% { opacity:1; } 100% { opacity:0; } }
+    @keyframes ripOut { 0% { transform: scale(0.3); opacity: 0.95; } 100% { transform: scale(2.0); opacity: 0; } }
+    @keyframes swUp { 0%,100% { transform: translateY(6px); opacity: 0.4; } 50% { transform: translateY(-6px); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Left: 3D Keyboard Shortcuts Deck (x=30, w=724) -->
+  <g transform="translate(30, 26)">
+    <rect width="724" height="338" rx="20" fill="url(#glass)" stroke="#00F0FF" stroke-opacity="0.38" stroke-width="1.4"/>
+    <text x="24" y="34" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">KEYBOARD POWER SHORTCUTS</text>
+
+    <!-- Row 1 Keys: SPACE, J, K, L -->
+    <g transform="translate(24, 54)">
+      <!-- Space -->
+      <g class="kp1">
+        <rect x="0" y="6" width="210" height="72" rx="14" fill="#080512"/>
+        <rect x="0" y="0" width="210" height="70" rx="14" fill="url(#keyTop)" stroke="#C8FF00" stroke-width="1.6"/>
+        <text x="105" y="33" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="900">SPACE</text>
+        <text x="105" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Play / Pause Song</text>
+      </g>
+      <!-- J / K -->
+      <g transform="translate(228, 0)">
+        <g class="kp2">
+          <rect x="0" y="6" width="140" height="72" rx="14" fill="#080512"/>
+          <rect x="0" y="0" width="140" height="70" rx="14" fill="url(#keyTop)" stroke="#00F0FF" stroke-opacity="0.65" stroke-width="1.4"/>
+          <text x="70" y="33" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="900">J / K</text>
+          <text x="70" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Next / Prev Bar</text>
+        </g>
+      </g>
+      <!-- L -->
+      <g transform="translate(386, 0)">
+        <g class="kp3">
+          <rect x="0" y="6" width="136" height="72" rx="14" fill="#080512"/>
+          <rect x="0" y="0" width="136" height="70" rx="14" fill="url(#keyTop)" stroke="#FF2E93" stroke-opacity="0.7" stroke-width="1.4"/>
+          <text x="68" y="33" text-anchor="middle" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="900">L</text>
+          <text x="68" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Save to Vault</text>
+        </g>
+      </g>
+      <!-- S -->
+      <g transform="translate(540, 0)">
+        <g class="kp4">
+          <rect x="0" y="6" width="136" height="72" rx="14" fill="#080512"/>
+          <rect x="0" y="0" width="136" height="70" rx="14" fill="url(#keyTop)" stroke="#C8FF00" stroke-opacity="0.65" stroke-width="1.4"/>
+          <text x="68" y="33" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="900">S</text>
+          <text x="68" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Bar Card PNG</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Row 2 Keys: F, [, ], ? -->
+    <g transform="translate(24, 150)">
+      <!-- F -->
+      <g class="kp5">
+        <rect x="0" y="6" width="174" height="72" rx="14" fill="#080512"/>
+        <rect x="0" y="0" width="174" height="70" rx="14" fill="url(#keyTop)" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.4"/>
+        <text x="87" y="33" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="900">F</text>
+        <text x="87" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Fullscreen Karaoke</text>
+      </g>
+      <!-- [ and ] -->
+      <g transform="translate(192, 0)">
+        <g class="kp6">
+          <rect x="0" y="6" width="246" height="72" rx="14" fill="#080512"/>
+          <rect x="0" y="0" width="246" height="70" rx="14" fill="url(#keyTop)" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.4"/>
+          <text x="123" y="33" text-anchor="middle" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="900">[   /   ]</text>
+          <text x="123" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Fine-Tune Sync ±0.5s</text>
+        </g>
+      </g>
+      <!-- ? -->
+      <g transform="translate(456, 0)">
+        <rect x="0" y="6" width="220" height="72" rx="14" fill="#080512"/>
+        <rect x="0" y="0" width="220" height="70" rx="14" fill="url(#keyTop)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.4"/>
+        <text x="110" y="33" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="900">?</text>
+        <text x="110" y="54" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">Toggle Cheat Sheet</text>
+      </g>
+    </g>
+
+    <!-- Live Triggered Action Toast Strip -->
+    <g transform="translate(24, 256)">
+      <rect width="676" height="54" rx="16" fill="#0A0718" stroke="#C8FF00" stroke-opacity="0.45"/>
+      <circle cx="24" cy="27" r="5" fill="#C8FF00" filter="url(#limeGlow)"/>
+      <text x="44" y="32" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" class="t1">[SPACE]  ▶  Playing Khatta Flow · Sync ON</text>
+      <text x="44" y="32" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" class="t2">[J]  ↓  Jumped to Bar 02 · Decoding in Hinglish</text>
+      <text x="44" y="32" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" class="t3">[L]  ♥  Saved Bar 02 to The Vault!</text>
+      <text x="44" y="32" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" class="t4">[S]  ✦  Opened 1080×1920 Bar Card Studio</text>
+      <text x="44" y="32" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" class="t5">[F]  ⚡  Entered Fullscreen Kinetic Karaoke Mode</text>
+    </g>
+  </g>
+
+  <!-- Right: 4 Touch Gestures Panel (x=774, w=396) -->
+  <g transform="translate(774, 26)">
+    <rect width="396" height="338" rx="20" fill="url(#glass)" stroke="#FF2E93" stroke-opacity="0.4" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">MOBILE &amp; POINTER GESTURES</text>
+
+    <!-- 1. Single Tap -->
+    <g transform="translate(22, 54)">
+      <rect width="352" height="58" rx="14" fill="#0D091D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <circle cx="32" cy="29" r="10" fill="none" stroke="#C8FF00" stroke-width="2" class="rip"/>
+      <circle cx="32" cy="29" r="4" fill="#C8FF00"/>
+      <text x="60" y="25" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">Single-Tap Any Lyric Bar</text>
+      <text x="60" y="44" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">Seeks audio &amp; opens AI decode</text>
+    </g>
+
+    <!-- 2. Double Tap -->
+    <g transform="translate(22, 122)">
+      <rect width="352" height="58" rx="14" fill="#0D091D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <circle cx="32" cy="29" r="10" fill="none" stroke="#FF2E93" stroke-width="2" class="rip"/>
+      <path d="M32 34s-6-3.8-6-7.8a3.4 3.4 0 0 1 6-2.2 3.4 3.4 0 0 1 6 2.2c0 4-6 7.8-6 7.8z" fill="#FF2E93"/>
+      <text x="60" y="25" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">Double-Tap Any Lyric Bar</text>
+      <text x="60" y="44" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="11">Heart burst + saves to Vault</text>
+    </g>
+
+    <!-- 3. Long Press -->
+    <g transform="translate(22, 190)">
+      <rect width="352" height="58" rx="14" fill="#0D091D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <circle cx="32" cy="29" r="11" fill="none" stroke="#00F0FF" stroke-width="2" class="rip"/>
+      <circle cx="32" cy="29" r="6" fill="#00F0FF" fill-opacity="0.4"/>
+      <text x="60" y="25" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">Long-Press / Right-Click</text>
+      <text x="60" y="44" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="11">Creates 1080×1920 Story Card</text>
+    </g>
+
+    <!-- 4. Swipe Up -->
+    <g transform="translate(22, 258)">
+      <rect width="352" height="58" rx="14" fill="#0D091D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <g transform="translate(32, 29)">
+        <path d="M0 7V-7M-5 -2L0 -7L5 -2" fill="none" stroke="#A855F7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="swipe"/>
+      </g>
+      <text x="60" y="25" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">Swipe Up on Player Bar</text>
+      <text x="60" y="44" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="11">Launches Fullscreen Karaoke</text>
+    </g>
+  </g>
+</svg>

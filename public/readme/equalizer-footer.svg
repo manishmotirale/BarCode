@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="BARCODE — Decode the bars. Understand the art.">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#130A29"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="38%" stop-color="#A855F7"/>
+      <stop offset="70%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#C8FF00"/>
+    </linearGradient>
+    <filter id="fGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="fClip">
+      <rect width="1200" height="124" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .b1 { animation: pulseB 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .b2 { animation: pulseB 0.95s ease-in-out 0.2s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .b3 { animation: pulseB 1.35s ease-in-out 0.35s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .b4 { animation: pulseB 1.05s ease-in-out 0.55s infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes pulseB {
+      0%, 100% { transform: scaleY(0.35); opacity: 0.55; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+  </style>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="124" fill="url(#fBg)"/>
+    <!-- Animated Spectral BARCODE Bars -->
+    <g filter="url(#fGlow)" fill="url(#barGrad)" opacity="0.72">
+      <rect x="44" y="76" width="5" height="48" rx="2.5" class="b1"/>
+      <rect x="64" y="64" width="8" height="60" rx="3" class="b2"/>
+      <rect x="86" y="84" width="4" height="40" rx="2" class="b3"/>
+      <rect x="104" y="58" width="6" height="66" rx="3" class="b4"/>
+      <rect x="124" y="74" width="5" height="50" rx="2.5" class="b2"/>
+      <rect x="144" y="68" width="9" height="56" rx="3" class="b1"/>
+      <rect x="168" y="82" width="4" height="42" rx="2" class="b4"/>
+      <rect x="186" y="62" width="6" height="62" rx="3" class="b3"/>
+
+      <rect x="1008" y="62" width="6" height="62" rx="3" class="b3"/>
+      <rect x="1028" y="82" width="4" height="42" rx="2" class="b4"/>
+      <rect x="1046" y="68" width="9" height="56" rx="3" class="b1"/>
+      <rect x="1068" y="74" width="5" height="50" rx="2.5" class="b2"/>
+      <rect x="1086" y="58" width="6" height="66" rx="3" class="b4"/>
+      <rect x="1106" y="84" width="4" height="40" rx="2" class="b3"/>
+      <rect x="1124" y="64" width="8" height="60" rx="3" class="b2"/>
+      <rect x="1146" y="76" width="5" height="48" rx="2.5" class="b1"/>
+    </g>
+
+    <text x="600" y="54" text-anchor="middle" fill="#F7F6FF" font-family="'Syne', 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="900" letter-spacing="6">
+      BAR<tspan fill="#C8FF00">CODE</tspan>
+    </text>
+    <text x="600" y="82" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" letter-spacing="2.2">
+      DECODE THE BARS · UNDERSTAND THE ART
+    </text>
+    <rect x="1" y="1" width="1198" height="122" rx="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>

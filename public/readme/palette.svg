@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="BARCODE neon theme system swatches and animated Auto-Theme per song palette morph demo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1230" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C081B" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="art1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8FF00"/><stop offset="50%" stop-color="#FF2E93"/><stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="art2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00F0FF"/><stop offset="50%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="art3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9500"/><stop offset="50%" stop-color="#FF2E93"/><stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sw1 { animation: flt 4.4s ease-in-out 0.0s infinite; }
+    .sw2 { animation: flt 4.4s ease-in-out 0.6s infinite; }
+    .sw3 { animation: flt 4.4s ease-in-out 1.2s infinite; }
+    .sw4 { animation: flt 4.4s ease-in-out 1.8s infinite; }
+    .sw5 { animation: flt 4.4s ease-in-out 2.4s infinite; }
+    .th1 { animation: t1 9s ease-in-out infinite; }
+    .th2 { animation: t2 9s ease-in-out infinite; }
+    .th3 { animation: t3 9s ease-in-out infinite; }
+    @keyframes flt { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes t1 { 0%,29% { opacity:1; } 33%,96% { opacity:0; } 100% { opacity:1; } }
+    @keyframes t2 { 0%,30% { opacity:0; } 34%,63% { opacity:1; } 67%,100% { opacity:0; } }
+    @keyframes t3 { 0%,64% { opacity:0; } 68%,96% { opacity:1; } 100% { opacity:0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Row: 5 Floating Neon Swatch Cards (w=214, gap=16 => 5*214 + 4*16 = 1134, start x=33) -->
+  <!-- 1. Obsidian Stage -->
+  <g transform="translate(33, 28)">
+    <g class="sw1">
+      <rect width="214" height="156" rx="18" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4"/>
+      <rect x="14" y="14" width="186" height="62" rx="12" fill="#06040D" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="107" y="50" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="800">#06040D</text>
+      <text x="16" y="102" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Obsidian Stage</text>
+      <text x="16" y="122" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Deep midnight studio base</text>
+      <text x="16" y="139" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">--color-bg</text>
+    </g>
+  </g>
+
+  <!-- 2. Acid Lime -->
+  <g transform="translate(263, 28)">
+    <g class="sw2">
+      <rect width="214" height="156" rx="18" fill="url(#glass)" stroke="#C8FF00" stroke-opacity="0.6" stroke-width="1.5"/>
+      <rect x="14" y="14" width="186" height="62" rx="12" fill="#C8FF00" filter="url(#glow)"/>
+      <text x="107" y="50" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="900">#C8FF00</text>
+      <text x="16" y="102" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Acid Lime</text>
+      <text x="16" y="122" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Primary CTAs &amp; active dock</text>
+      <text x="16" y="139" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10">--color-acid</text>
+    </g>
+  </g>
+
+  <!-- 3. Hyper Pink -->
+  <g transform="translate(493, 28)">
+    <g class="sw3">
+      <rect width="214" height="156" rx="18" fill="url(#glass)" stroke="#FF2E93" stroke-opacity="0.6" stroke-width="1.5"/>
+      <rect x="14" y="14" width="186" height="62" rx="12" fill="#FF2E93" filter="url(#glow)"/>
+      <text x="107" y="50" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="900">#FF2E93</text>
+      <text x="16" y="102" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Hyper Pink</text>
+      <text x="16" y="122" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Deep decode &amp; Vault bursts</text>
+      <text x="16" y="139" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10">--color-pink</text>
+    </g>
+  </g>
+
+  <!-- 4. Laser Cyan -->
+  <g transform="translate(723, 28)">
+    <g class="sw4">
+      <rect width="214" height="156" rx="18" fill="url(#glass)" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="1.5"/>
+      <rect x="14" y="14" width="186" height="62" rx="12" fill="#00F0FF" filter="url(#glow)"/>
+      <text x="107" y="50" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="900">#00F0FF</text>
+      <text x="16" y="102" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Laser Cyan</text>
+      <text x="16" y="122" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Synced badges &amp; slang links</text>
+      <text x="16" y="139" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10">--color-cyan</text>
+    </g>
+  </g>
+
+  <!-- 5. Ultraviolet -->
+  <g transform="translate(953, 28)">
+    <g class="sw5">
+      <rect width="214" height="156" rx="18" fill="url(#glass)" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.5"/>
+      <rect x="14" y="14" width="186" height="62" rx="12" fill="#A855F7" filter="url(#glow)"/>
+      <text x="107" y="50" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="900">#A855F7</text>
+      <text x="16" y="102" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Ultraviolet</text>
+      <text x="16" y="122" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Rhyme arcs &amp; aurora glows</text>
+      <text x="16" y="139" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10">--color-violet</text>
+    </g>
+  </g>
+
+  <!-- Bottom Live Demo: Auto-Theme per Song -->
+  <g transform="translate(33, 210)">
+    <rect width="1134" height="154" rx="20" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.3"/>
+    <text x="24" y="30" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">AUTO-THEME PER SONG</text>
+    <text x="224" y="30" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">CORS-safe /api/artwork → extracts 3 dominant colours → morphs Studio UI live</text>
+
+    <!-- Connector paths for 3 flying palette orbs -->
+    <path d="M138 78 C240 50 310 50 432 76" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="5 5"/>
+    <path d="M138 96 L432 96" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="5 5"/>
+    <path d="M138 114 C240 140 310 140 432 116" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="5 5"/>
+
+    <!-- Flying orbs -->
+    <circle r="7" fill="#C8FF00" filter="url(#glow)"><animateMotion dur="2.6s" repeatCount="indefinite" path="M138 78 C240 50 310 50 432 76"/></circle>
+    <circle r="7" fill="#FF2E93" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite" path="M138 96 L432 96"/></circle>
+    <circle r="7" fill="#00F0FF" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M138 114 C240 140 310 140 432 116"/></circle>
+
+    <!-- Extracting Pill in Middle -->
+    <rect x="218" y="81" width="144" height="30" rx="15" fill="#0A0716" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="290" y="100" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">/api/artwork</text>
+
+    <!-- 3 Cycling Song + Live Studio Preview States -->
+    <!-- Theme 1: Acid Lime / Hyper Pink -->
+    <g class="th1">
+      <rect x="26" y="48" width="96" height="90" rx="14" fill="url(#art1)" stroke="#C8FF00" stroke-width="1.8"/>
+      <text x="74" y="99" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="14" font-weight="900">KHATTA</text>
+      <g transform="translate(442, 46)">
+        <rect width="664" height="92" rx="16" fill="#0C081B" stroke="#C8FF00" stroke-opacity="0.7" stroke-width="1.6"/>
+        <rect x="0" y="12" width="5" height="68" rx="2.5" fill="#C8FF00"/>
+        <text x="22" y="34" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Khatta Flow — Seedhe Maut</text>
+        <text x="22" y="54" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11">Palette: #C8FF00 · #FF2E93 · #A855F7</text>
+        <rect x="22" y="66" width="460" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+        <rect x="22" y="66" width="320" height="8" rx="4" fill="#C8FF00"/>
+        <rect x="524" y="26" width="118" height="38" rx="19" fill="#C8FF00"/>
+        <text x="583" y="50" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Sync ON</text>
+      </g>
+    </g>
+
+    <!-- Theme 2: Laser Cyan / Ultraviolet -->
+    <g class="th2">
+      <rect x="26" y="48" width="96" height="90" rx="14" fill="url(#art2)" stroke="#00F0FF" stroke-width="1.8"/>
+      <text x="74" y="99" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="14" font-weight="900">BROWN</text>
+      <g transform="translate(442, 46)">
+        <rect width="664" height="92" rx="16" fill="#0C081B" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="1.6"/>
+        <rect x="0" y="12" width="5" height="68" rx="2.5" fill="#00F0FF"/>
+        <text x="22" y="34" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Brown Munde — AP Dhillon</text>
+        <text x="22" y="54" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="11">Palette: #00F0FF · #3B82F6 · #A855F7</text>
+        <rect x="22" y="66" width="460" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+        <rect x="22" y="66" width="260" height="8" rx="4" fill="#00F0FF"/>
+        <rect x="524" y="26" width="118" height="38" rx="19" fill="#00F0FF"/>
+        <text x="583" y="50" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Sync ON</text>
+      </g>
+    </g>
+
+    <!-- Theme 3: Neon Orange / Gold -->
+    <g class="th3">
+      <rect x="26" y="48" width="96" height="90" rx="14" fill="url(#art3)" stroke="#FF9500" stroke-width="1.8"/>
+      <text x="74" y="99" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="14" font-weight="900">MIRCHI</text>
+      <g transform="translate(442, 46)">
+        <rect width="664" height="92" rx="16" fill="#0C081B" stroke="#FF9500" stroke-opacity="0.7" stroke-width="1.6"/>
+        <rect x="0" y="12" width="5" height="68" rx="2.5" fill="#FF9500"/>
+        <text x="22" y="34" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Mirchi — DIVINE</text>
+        <text x="22" y="54" fill="#FDBA74" font-family="ui-monospace, Consolas, monospace" font-size="11">Palette: #FF9500 · #FF2E93 · #FACC15</text>
+        <rect x="22" y="66" width="460" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+        <rect x="22" y="66" width="380" height="8" rx="4" fill="#FF9500"/>
+        <rect x="524" y="26" width="118" height="38" rx="19" fill="#FF9500"/>
+        <text x="583" y="50" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Sync ON</text>
+      </g>
+    </g>
+  </g>
+</svg>

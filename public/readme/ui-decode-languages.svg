@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="BARCODE 4-language AI breakdown cycling seamlessly through Hinglish, English, Hindi, and Marathi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="80%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06040D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLime" cx="18%" cy="75%" r="42%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06040D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1334" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#0B0718" stop-opacity="0.94"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    /* Sliding Acid Lime tab pill across 4 slots (150px pitch) over 12s (3s per language) */
+    .tab-pill { animation: slideTab 12s cubic-bezier(0.65,0,0.35,1) infinite; }
+    @keyframes slideTab {
+      0%, 21%   { transform: translateX(0px); }
+      25%, 46%  { transform: translateX(152px); }
+      50%, 71%  { transform: translateX(304px); }
+      75%, 96%  { transform: translateX(456px); }
+      100%      { transform: translateX(0px); }
+    }
+    .lang1 { animation: l1 12s ease-in-out infinite; }
+    .lang2 { animation: l2 12s ease-in-out infinite; }
+    .lang3 { animation: l3 12s ease-in-out infinite; }
+    .lang4 { animation: l4 12s ease-in-out infinite; }
+    @keyframes l1 { 0%,22% { opacity:1; } 25%,97% { opacity:0; } 100% { opacity:1; } }
+    @keyframes l2 { 0%,23% { opacity:0; } 26%,47% { opacity:1; } 50%,100% { opacity:0; } }
+    @keyframes l3 { 0%,48% { opacity:0; } 51%,72% { opacity:1; } 75%,100% { opacity:0; } }
+    @keyframes l4 { 0%,73% { opacity:0; } 76%,97% { opacity:1; } 100% { opacity:0; } }
+    .beam-dash { stroke-dasharray: 8 8; animation: dashFlow 1.2s linear infinite; }
+    @keyframes dashFlow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#glowPink)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#glowLime)"/>
+  <rect width="1200" height="440" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Left: Active Lyric Bar Card -->
+  <g transform="translate(34, 62)">
+    <rect width="414" height="316" rx="20" fill="url(#glass)" stroke="#C8FF00" stroke-opacity="0.45" stroke-width="1.5"/>
+    <rect x="0" y="18" width="5" height="280" rx="2.5" fill="#C8FF00" filter="url(#glow)"/>
+    <rect x="24" y="24" width="150" height="24" rx="12" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.55"/>
+    <text x="99" y="40" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">SELECTED BAR · 01</text>
+
+    <text x="24" y="96" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="26" font-weight="900">&quot;Mic pe <tspan fill="#D8B4FE">aag</tspan>,</text>
+    <text x="24" y="132" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="26" font-weight="900">mera flow hai <tspan fill="#C8FF00">cold</tspan>&quot;</text>
+
+    <!-- Phonetic & Wordplay Pills -->
+    <g transform="translate(24, 162)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+      <rect width="74" height="28" rx="14" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7" stroke-opacity="0.65"/>
+      <text x="37" y="18" text-anchor="middle" fill="#D8B4FE">aag</text>
+      <rect x="84" width="74" height="28" rx="14" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+      <text x="121" y="18" text-anchor="middle" fill="#C8FF00">cold</text>
+      <rect x="168" width="84" height="28" rx="14" fill="#00F0FF" fill-opacity="0.15" stroke="#00F0FF" stroke-opacity="0.55"/>
+      <text x="210" y="18" text-anchor="middle" fill="#7CF7FF">9 syllables</text>
+    </g>
+
+    <line x1="24" y1="216" x2="390" y2="216" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="244" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600">Song: <tspan fill="#F7F6FF">Khatta Flow — Seedhe Maut</tspan></text>
+    <text x="24" y="270" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600">Route: <tspan fill="#00F0FF" font-family="ui-monospace, Consolas, monospace">/api/analyze/bar</tspan></text>
+    <rect x="24" y="284" width="174" height="22" rx="11" fill="#34D399" fill-opacity="0.15" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="111" y="299" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">AI · LOCALSTORAGE CACHED</text>
+  </g>
+
+  <!-- Animated Neon Data Beam Connector -->
+  <path d="M448 220 L516 220" stroke="#C8FF00" stroke-width="3" class="beam-dash"/>
+  <circle r="5" fill="#C8FF00" filter="url(#glow)">
+    <animateMotion dur="1.5s" repeatCount="indefinite" path="M448 220 L516 220"/>
+  </circle>
+
+  <!-- Right: Cycling 4-Language Decode Panel -->
+  <g transform="translate(516, 40)">
+    <rect width="650" height="360" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.4"/>
+
+    <!-- Top Language Tabs Bar (4 tabs * 152px inside 614px rail) -->
+    <g transform="translate(18, 20)">
+      <rect width="614" height="46" rx="23" fill="#090614" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <!-- Sliding Acid Lime active pill -->
+      <g class="tab-pill">
+        <rect x="4" y="4" width="150" height="38" rx="19" fill="#C8FF00" filter="url(#glow)"/>
+      </g>
+      <!-- Inactive labels -->
+      <g font-family="'Segoe UI', 'Nirmala UI', system-ui, sans-serif" font-size="14" font-weight="800" fill="#B4ADC9">
+        <text x="79" y="28" text-anchor="middle">Hinglish</text>
+        <text x="231" y="28" text-anchor="middle">English</text>
+        <text x="383" y="28" text-anchor="middle">हिन्दी</text>
+        <text x="535" y="28" text-anchor="middle">मराठी</text>
+      </g>
+      <!-- Active dark overlays synced to pill -->
+      <g font-family="'Segoe UI', 'Nirmala UI', system-ui, sans-serif" font-size="14" font-weight="900" fill="#06040D">
+        <text x="79" y="28" text-anchor="middle" class="lang1">Hinglish</text>
+        <text x="231" y="28" text-anchor="middle" class="lang2">English</text>
+        <text x="383" y="28" text-anchor="middle" class="lang3">हिन्दी</text>
+        <text x="535" y="28" text-anchor="middle" class="lang4">मराठी</text>
+      </g>
+    </g>
+
+    <!-- Scene 1: HINGLISH -->
+    <g transform="translate(26, 86)" class="lang1">
+      <rect width="598" height="104" rx="14" fill="#0E0A1E" stroke="#00F0FF" stroke-opacity="0.35"/>
+      <text x="18" y="26" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LITERAL MEANING · HINGLISH</text>
+      <text x="18" y="54" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Mic pe energy bilkul aag jaisi hai, par mera</text>
+      <text x="18" y="79" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">flow ekdum chill, thanda aur controlled rehta hai.</text>
+
+      <rect y="118" width="598" height="96" rx="14" fill="#FF2E93" fill-opacity="0.1" stroke="#FF2E93" stroke-opacity="0.4"/>
+      <text x="18" y="144" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">DEEPER MEANING &amp; CRAFT</text>
+      <text x="18" y="172" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">Aag (heat) aur cold (ice) ka classic contrast flex — bina</text>
+      <text x="18" y="195" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">panic kiye lethal punchlines drop karne ka confident andaaz.</text>
+    </g>
+
+    <!-- Scene 2: ENGLISH -->
+    <g transform="translate(26, 86)" class="lang2">
+      <rect width="598" height="104" rx="14" fill="#0E0A1E" stroke="#00F0FF" stroke-opacity="0.35"/>
+      <text x="18" y="26" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LITERAL MEANING · ENGLISH</text>
+      <text x="18" y="54" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Fire on the microphone, yet the delivery stays</text>
+      <text x="18" y="79" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">ice-cold, surgical, and completely effortless.</text>
+
+      <rect y="118" width="598" height="96" rx="14" fill="#FF2E93" fill-opacity="0.1" stroke="#FF2E93" stroke-opacity="0.4"/>
+      <text x="18" y="144" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">DEEPER MEANING &amp; CRAFT</text>
+      <text x="18" y="172" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">Uses sharp thermal antithesis ("aag" vs "cold") to boast</text>
+      <text x="18" y="195" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">about high-impact bars delivered with calm technical mastery.</text>
+    </g>
+
+    <!-- Scene 3: HINDI -->
+    <g transform="translate(26, 86)" class="lang3">
+      <rect width="598" height="104" rx="14" fill="#0E0A1E" stroke="#00F0FF" stroke-opacity="0.35"/>
+      <text x="18" y="26" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LITERAL MEANING · हिन्दी</text>
+      <text x="18" y="54" fill="#F7F6FF" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700">माइक पर आग जैसी तेज़ ऊर्जा है, लेकिन मेरा</text>
+      <text x="18" y="79" fill="#F7F6FF" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700">फ्लो बिल्कुल ठंडा, शांत और सधा हुआ रहता है।</text>
+
+      <rect y="118" width="598" height="96" rx="14" fill="#FF2E93" fill-opacity="0.1" stroke="#FF2E93" stroke-opacity="0.4"/>
+      <text x="18" y="144" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">गहरा अर्थ · WORDPLAY</text>
+      <text x="18" y="172" fill="#E8E4F8" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="14.5">यहाँ 'आग' और 'कोल्ड' के विरोधाभास से रैपर अपने</text>
+      <text x="18" y="195" fill="#E8E4F8" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="14.5">आत्मविश्वास और दमदार तकनीकी नियंत्रण को दर्शाता है।</text>
+    </g>
+
+    <!-- Scene 4: MARATHI -->
+    <g transform="translate(26, 86)" class="lang4">
+      <rect width="598" height="104" rx="14" fill="#0E0A1E" stroke="#00F0FF" stroke-opacity="0.35"/>
+      <text x="18" y="26" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LITERAL MEANING · मराठी</text>
+      <text x="18" y="54" fill="#F7F6FF" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700">माइकवर आगीसारखी धडाकेबाज ऊर्जा आहे, पण माझा</text>
+      <text x="18" y="79" fill="#F7F6FF" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="16" font-weight="700">फ्लो एकदम थंड, सहज आणि पूर्णपणे संयमी आहे.</text>
+
+      <rect y="118" width="598" height="96" rx="14" fill="#FF2E93" fill-opacity="0.1" stroke="#FF2E93" stroke-opacity="0.4"/>
+      <text x="18" y="144" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">खोल अर्थ · WORDPLAY</text>
+      <text x="18" y="172" fill="#E8E4F8" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="14.5">'आग' आणि 'कोल्ड' या विरोधाभासातून रॅपर आपली</text>
+      <text x="18" y="195" fill="#E8E4F8" font-family="'Nirmala UI', 'Noto Sans Devanagari', sans-serif" font-size="14.5">स्टाईल, आत्मविश्वास आणि लयीवरची पकड दाखवतो.</text>
+    </g>
+
+    <!-- Persistent Bottom Tags Row -->
+    <g transform="translate(26, 314)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+      <rect width="146" height="28" rx="14" fill="#FF2E93" fill-opacity="0.18" stroke="#FF2E93" stroke-opacity="0.6"/>
+      <text x="73" y="18" text-anchor="middle" fill="#FF8AC2">DOUBLE ENTENDRE</text>
+      <rect x="156" width="84" height="28" rx="14" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.6"/>
+      <text x="198" y="18" text-anchor="middle" fill="#C8FF00">#FLEX</text>
+      <rect x="250" width="96" height="28" rx="14" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.6"/>
+      <text x="298" y="18" text-anchor="middle" fill="#D8B4FE">#HUSTLE</text>
+      <text x="598" y="18" text-anchor="end" fill="#766F8E">Auto-switches every 3s</text>
+    </g>
+  </g>
+</svg>

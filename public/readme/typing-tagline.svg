@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 78" width="1200" height="78" role="img" aria-label="BARCODE live typing feature highlights">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140E26"/>
+      <stop offset="100%" stop-color="#090614"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#00F0FF" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#FF2E93" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C8FF00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C8FF00" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="limeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="outerPill">
+      <rect x="110" y="10" width="980" height="58" rx="29"/>
+    </clipPath>
+    <clipPath id="typeClip1">
+      <rect x="200" y="16" width="0" height="46">
+        <animate attributeName="width" values="0;740;740;0;0" keyTimes="0;0.14;0.22;0.245;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip2">
+      <rect x="200" y="16" width="0" height="46">
+        <animate attributeName="width" values="0;0;780;780;0;0" keyTimes="0;0.25;0.39;0.47;0.495;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip3">
+      <rect x="200" y="16" width="0" height="46">
+        <animate attributeName="width" values="0;0;780;780;0;0" keyTimes="0;0.50;0.64;0.72;0.745;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeClip4">
+      <rect x="200" y="16" width="0" height="46">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.75;0.89;0.97;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sweep { animation: sweepX 5s linear infinite; }
+    .dot-pulse { animation: pulseDot 1.6s ease-in-out infinite; }
+    .eq1 { animation: eq 0.9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .eq2 { animation: eq 0.7s ease-in-out 0.15s infinite; transform-box: fill-box; transform-origin: center; }
+    .eq3 { animation: eq 1.05s ease-in-out 0.3s infinite; transform-box: fill-box; transform-origin: center; }
+    .caret { animation: blink 0.75s steps(1) infinite; }
+    @keyframes sweepX { 0% { transform: translateX(-280px); } 100% { transform: translateX(1180px); } }
+    @keyframes pulseDot { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.42); } 50% { transform: scaleY(1.15); } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#outerPill)">
+    <rect x="110" y="10" width="980" height="58" rx="29" fill="url(#pillBg)"/>
+    <rect x="110" y="10" width="260" height="58" fill="url(#scanSweep)" class="sweep"/>
+  </g>
+  <rect x="111" y="11" width="978" height="56" rx="28" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Left live barcode equalizer glyph -->
+  <g transform="translate(142, 25)" filter="url(#limeGlow)">
+    <rect x="0" y="7" width="3.5" height="14" rx="1.7" fill="#FF2E93" class="eq1"/>
+    <rect x="7" y="2" width="3.5" height="24" rx="1.7" fill="#C8FF00" class="eq2"/>
+    <rect x="14" y="6" width="3.5" height="16" rx="1.7" fill="#00F0FF" class="eq3"/>
+    <rect x="21" y="9" width="3.5" height="10" rx="1.7" fill="#A855F7" class="eq1"/>
+  </g>
+
+  <!-- Prompt chevron -->
+  <text x="184" y="45" fill="#C8FF00" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="18" font-weight="800">&gt;</text>
+
+  <!-- 4 cycled typing taglines (strictly 1 visible at a time) -->
+  <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="0.4">
+    <g clip-path="url(#typeClip1)">
+      <text x="206" y="45" fill="#F7F6FF">Drop a song. <tspan fill="#C8FF00">Decode the bars.</tspan> Feel every rhyme scheme.</text>
+    </g>
+    <g clip-path="url(#typeClip2)">
+      <text x="206" y="45" fill="#F7F6FF">Full-song YouTube audio <tspan fill="#00F0FF">+ live LRC-synced lyrics.</tspan></text>
+    </g>
+    <g clip-path="url(#typeClip3)">
+      <text x="206" y="45" fill="#F7F6FF">Tap any bar to decode in <tspan fill="#FF2E93">Hinglish · EN · हिन्दी · मराठी</tspan></text>
+    </g>
+    <g clip-path="url(#typeClip4)">
+      <text x="206" y="45" fill="#F7F6FF">Save to <tspan fill="#FF2E93">The Vault</tspan> · Export <tspan fill="#C8FF00">1080×1920 Story Bar Cards</tspan></text>
+    </g>
+  </g>
+
+  <!-- Right live status chip + blinking cursor -->
+  <g transform="translate(996, 26)">
+    <rect x="0" y="0" width="76" height="26" rx="13" fill="#C8FF00" fill-opacity="0.14" stroke="#C8FF00" stroke-opacity="0.5"/>
+    <circle cx="15" cy="13" r="4" fill="#C8FF00" class="dot-pulse" filter="url(#limeGlow)"/>
+    <text x="45" y="17" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="11" font-weight="800" letter-spacing="1">LIVE</text>
+  </g>
+  <rect x="976" y="29" width="9" height="20" rx="2" fill="#C8FF00" class="caret" filter="url(#limeGlow)"/>
+</svg>

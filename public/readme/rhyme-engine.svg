@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="BARCODE multilingual phonetic and rhyme engine visualizing laser bar scanning, colour-coded rhyme families, animated Bezier rhyme arcs, syllable counts, and flow cadence strip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1334" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#0B0718" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="laserGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#C8FF00" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C8FF00" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .laser { animation: scanDown 10s ease-in-out infinite; }
+    .arc-a { stroke-dasharray: 160; animation: drawArcA 10s ease-in-out infinite; }
+    .arc-b { stroke-dasharray: 160; animation: drawArcB 10s ease-in-out infinite; }
+    .arc-c { stroke-dasharray: 160; animation: drawArcC 10s ease-in-out infinite; }
+    .arc-i { stroke-dasharray: 180; animation: drawArcI 10s ease-in-out infinite; }
+    .flow-bar1 { animation: flowWave 2.4s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .flow-bar2 { animation: flowWave 2.4s ease-in-out 0.2s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .flow-bar3 { animation: flowWave 2.4s ease-in-out 0.4s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .flow-bar4 { animation: flowWave 2.4s ease-in-out 0.6s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .flow-bar5 { animation: flowWave 2.4s ease-in-out 0.8s infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes scanDown {
+      0% { transform: translateY(0px); opacity: 0.9; }
+      72% { transform: translateY(254px); opacity: 0.95; }
+      88% { transform: translateY(254px); opacity: 0.15; }
+      100% { transform: translateY(0px); opacity: 0.9; }
+    }
+    @keyframes drawArcA { 0%,12% { stroke-dashoffset: 160; } 28%,88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 160; } }
+    @keyframes drawArcI { 0%,16% { stroke-dashoffset: 180; } 34%,88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 180; } }
+    @keyframes drawArcB { 0%,34% { stroke-dashoffset: 160; } 52%,88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 160; } }
+    @keyframes drawArcC { 0%,56% { stroke-dashoffset: 160; } 74%,88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 160; } }
+    @keyframes flowWave { 0%,100% { transform: scaleY(0.55); } 50% { transform: scaleY(1.1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="450" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="450" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="448" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Info Strip -->
+  <text x="34" y="38" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">Deterministic Multilingual Phonetics &amp; Rhyme Graph</text>
+  <rect x="742" y="16" width="424" height="28" rx="14" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="954" y="34" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">0 API CALLS · EN G2P · DEVANAGARI · HINGLISH · &lt;5ms</text>
+
+  <!-- Main Lyric Analyzer Box (left) -->
+  <g transform="translate(34, 58)">
+    <rect width="746" height="292" rx="18" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.3"/>
+
+    <!-- Laser Scanner Line -->
+    <rect x="14" y="18" width="718" height="3" rx="1.5" fill="url(#laserGrad)" class="laser" filter="url(#glow)"/>
+
+    <!-- 6 Analyzed Bars (cross-OS aligned: neon word highlights + crisp right rhyme pills) -->
+    <!-- Row 1 -->
+    <g transform="translate(24, 22)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">01</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Mic pe <tspan fill="#D8B4FE" font-weight="900">aag</tspan>, mera flow hai <tspan fill="#C8FF00" font-weight="900">cold</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/oʊld/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">8 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#C8FF00"/>
+      <text x="608" y="20" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">A</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(24, 66)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">02</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Har bar mein <tspan fill="#D8B4FE" font-weight="900">raaz</tspan>, har line mein <tspan fill="#C8FF00" font-weight="900">gold</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/oʊld/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">9 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#C8FF00"/>
+      <text x="608" y="20" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">A</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(24, 110)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">03</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Gali se uthke, ab stage pe <tspan fill="#FF79BA" font-weight="900">naam</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#FF2E93" fill-opacity="0.2" stroke="#FF2E93" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/aːm/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">9 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#FF2E93"/>
+      <text x="608" y="20" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">B</text>
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(24, 154)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">04</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Shabdon ka khel, yeh mera <tspan fill="#FF79BA" font-weight="900">kaam</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#FF2E93" fill-opacity="0.2" stroke="#FF2E93" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/aːm/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">8 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#FF2E93"/>
+      <text x="608" y="20" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">B</text>
+    </g>
+
+    <!-- Row 5 -->
+    <g transform="translate(24, 198)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">05</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Beat pe chalti meri soch ki <tspan fill="#00F0FF" font-weight="900">rail</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/eɪl/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">9 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#00F0FF"/>
+      <text x="608" y="20" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">C</text>
+    </g>
+
+    <!-- Row 6 -->
+    <g transform="translate(24, 242)">
+      <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">06</text>
+      <text x="32" y="22" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700">Rhyme scheme tight, kabhi hoti na <tspan fill="#00F0FF" font-weight="900">fail</tspan></text>
+      <rect x="448" y="5" width="66" height="22" rx="11" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF" stroke-opacity="0.65"/>
+      <text x="481" y="20" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">/eɪl/</text>
+      <rect x="528" y="5" width="54" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.06"/>
+      <text x="555" y="20" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">9 syl</text>
+      <rect x="594" y="5" width="28" height="22" rx="7" fill="#00F0FF"/>
+      <text x="608" y="20" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">C</text>
+    </g>
+
+    <!-- Animated Curved Bezier Rhyme Arcs on Right Edge of Analyzer -->
+    <g fill="none" stroke-width="2.6" stroke-linecap="round" filter="url(#glow)">
+      <!-- A-A End Rhyme Arc -->
+      <path d="M654 38 C714 38 714 82 654 82" stroke="#C8FF00" class="arc-a"/>
+      <!-- B-B End Rhyme Arc -->
+      <path d="M654 126 C714 126 714 170 654 170" stroke="#FF2E93" class="arc-b"/>
+      <!-- C-C End Rhyme Arc -->
+      <path d="M654 214 C714 214 714 258 654 258" stroke="#00F0FF" class="arc-c"/>
+    </g>
+    <text x="708" y="64" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="800">END</text>
+    <text x="708" y="152" fill="#FF2E93" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="800">END</text>
+    <text x="708" y="240" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="800">END</text>
+  </g>
+
+  <!-- Right Panel: Detected Phonetic Features & IPA Rimes -->
+  <g transform="translate(800, 58)">
+    <rect width="366" height="292" rx="18" fill="url(#glass)" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1">PHONETIC TELEMETRY</text>
+
+    <g transform="translate(20, 52)">
+      <rect width="326" height="50" rx="12" fill="#C8FF00" fill-opacity="0.1" stroke="#C8FF00" stroke-opacity="0.4"/>
+      <text x="14" y="21" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">FAMILY A · PERFECT RHYME</text>
+      <text x="14" y="40" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="12.5">cold /oʊld/  ↔  gold /oʊld/</text>
+    </g>
+    <g transform="translate(20, 112)">
+      <rect width="326" height="50" rx="12" fill="#FF2E93" fill-opacity="0.1" stroke="#FF2E93" stroke-opacity="0.4"/>
+      <text x="14" y="21" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">FAMILY B · HINGLISH END</text>
+      <text x="14" y="40" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="12.5">naam /aːm/  ↔  kaam /aːm/</text>
+    </g>
+    <g transform="translate(20, 172)">
+      <rect width="326" height="50" rx="12" fill="#00F0FF" fill-opacity="0.1" stroke="#00F0FF" stroke-opacity="0.4"/>
+      <text x="14" y="21" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">FAMILY C · MULTISYLLABIC</text>
+      <text x="14" y="40" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="12.5">rail /eɪl/  ↔  fail /eɪl/</text>
+    </g>
+    <g transform="translate(20, 232)">
+      <rect width="326" height="44" rx="12" fill="#A855F7" fill-opacity="0.12" stroke="#A855F7" stroke-opacity="0.45"/>
+      <text x="14" y="26" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">INTERNAL SLANT: aag ↔ raaz (0.86)</text>
+    </g>
+  </g>
+
+  <!-- Bottom Flow Map Cadence Strip -->
+  <g transform="translate(34, 366)">
+    <rect width="1132" height="64" rx="16" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="20" y="27" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">FLOW MAP CADENCE STRIP</text>
+    <text x="20" y="47" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Avg 8.7 syl/bar · Density 88%</text>
+
+    <!-- Animated cadence bars across width -->
+    <g transform="translate(274, 12)">
+      <rect x="0" y="14" width="12" height="26" rx="4" fill="#C8FF00" class="flow-bar1"/>
+      <rect x="20" y="8" width="12" height="32" rx="4" fill="#A855F7" class="flow-bar2"/>
+      <rect x="40" y="4" width="12" height="36" rx="4" fill="#C8FF00" class="flow-bar3"/>
+      <rect x="60" y="18" width="12" height="22" rx="4" fill="#00F0FF" class="flow-bar4"/>
+      <rect x="80" y="10" width="12" height="30" rx="4" fill="#FF2E93" class="flow-bar5"/>
+      <rect x="100" y="6" width="12" height="34" rx="4" fill="#C8FF00" class="flow-bar1"/>
+      <rect x="120" y="14" width="12" height="26" rx="4" fill="#A855F7" class="flow-bar2"/>
+      <rect x="140" y="2" width="12" height="38" rx="4" fill="#FF2E93" class="flow-bar3"/>
+      <rect x="160" y="12" width="12" height="28" rx="4" fill="#00F0FF" class="flow-bar4"/>
+      <rect x="180" y="8" width="12" height="32" rx="4" fill="#C8FF00" class="flow-bar5"/>
+      <rect x="200" y="16" width="12" height="24" rx="4" fill="#FF2E93" class="flow-bar1"/>
+      <rect x="220" y="4" width="12" height="36" rx="4" fill="#00F0FF" class="flow-bar2"/>
+      <rect x="240" y="10" width="12" height="30" rx="4" fill="#A855F7" class="flow-bar3"/>
+      <rect x="260" y="6" width="12" height="34" rx="4" fill="#C8FF00" class="flow-bar4"/>
+      <rect x="280" y="15" width="12" height="25" rx="4" fill="#FF2E93" class="flow-bar5"/>
+      <rect x="300" y="8" width="12" height="32" rx="4" fill="#00F0FF" class="flow-bar1"/>
+      <rect x="340" y="14" width="12" height="26" rx="4" fill="#A855F7" class="flow-bar3"/>
+      <rect x="360" y="6" width="12" height="34" rx="4" fill="#FF2E93" class="flow-bar4"/>
+      <rect x="380" y="12" width="12" height="28" rx="4" fill="#00F0FF" class="flow-bar5"/>
+      <rect x="400" y="4" width="12" height="36" rx="4" fill="#C8FF00" class="flow-bar1"/>
+      <rect x="420" y="16" width="12" height="24" rx="4" fill="#FF2E93" class="flow-bar2"/>
+      <rect x="440" y="8" width="12" height="32" rx="4" fill="#00F0FF" class="flow-bar3"/>
+      <rect x="460" y="6" width="12" height="34" rx="4" fill="#A855F7" class="flow-bar4"/>
+      <rect x="480" y="12" width="12" height="28" rx="4" fill="#C8FF00" class="flow-bar5"/>
+      <rect x="500" y="4" width="12" height="36" rx="4" fill="#FF2E93" class="flow-bar1"/>
+      <rect x="520" y="10" width="12" height="30" rx="4" fill="#00F0FF" class="flow-bar2"/>
+      <rect x="540" y="6" width="12" height="34" rx="4" fill="#C8FF00" class="flow-bar3"/>
+      <rect x="560" y="16" width="12" height="24" rx="4" fill="#A855F7" class="flow-bar4"/>
+      <rect x="580" y="8" width="12" height="32" rx="4" fill="#FF2E93" class="flow-bar5"/>
+      <rect x="600" y="4" width="12" height="36" rx="4" fill="#00F0FF" class="flow-bar1"/>
+      <rect x="620" y="12" width="12" height="28" rx="4" fill="#C8FF00" class="flow-bar2"/>
+      <rect x="640" y="6" width="12" height="34" rx="4" fill="#FF2E93" class="flow-bar3"/>
+      <rect x="660" y="14" width="12" height="26" rx="4" fill="#A855F7" class="flow-bar4"/>
+      <rect x="680" y="4" width="12" height="36" rx="4" fill="#00F0FF" class="flow-bar5"/>
+      <rect x="700" y="10" width="12" height="30" rx="4" fill="#C8FF00" class="flow-bar1"/>
+      <rect x="720" y="6" width="12" height="34" rx="4" fill="#FF2E93" class="flow-bar2"/>
+      <rect x="740" y="12" width="12" height="28" rx="4" fill="#00F0FF" class="flow-bar3"/>
+      <rect x="760" y="4" width="12" height="36" rx="4" fill="#C8FF00" class="flow-bar4"/>
+      <rect x="780" y="14" width="12" height="26" rx="4" fill="#A855F7" class="flow-bar5"/>
+      <rect x="800" y="8" width="12" height="32" rx="4" fill="#FF2E93" class="flow-bar1"/>
+      <rect x="820" y="10" width="12" height="30" rx="4" fill="#00F0FF" class="flow-bar2"/>
+    </g>
+  </g>
+</svg>

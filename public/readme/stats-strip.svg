@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="1200" height="154" role="img" aria-label="BARCODE key metrics: 7 studio spaces, 4 decode languages, 5 music catalogs, 3 beat loops, 1080x1920 story cards, 0 keys in browser">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080512"/>
+      <stop offset="50%" stop-color="#110B22"/>
+      <stop offset="100%" stop-color="#080512"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19132E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C081A" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="rollClip">
+      <rect x="-45" y="-30" width="90" height="36"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .s1 { animation: hi 9s ease-in-out 0.0s infinite; }
+    .s2 { animation: hi 9s ease-in-out 1.5s infinite; }
+    .s3 { animation: hi 9s ease-in-out 3.0s infinite; }
+    .s4 { animation: hi 9s ease-in-out 4.5s infinite; }
+    .s5 { animation: hi 9s ease-in-out 6.0s infinite; }
+    .s6 { animation: hi 9s ease-in-out 7.5s infinite; }
+    .bar-sweep { animation: barRun 6s linear infinite; }
+    .roll1 { animation: numPop 3.6s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: center; }
+    .roll2 { animation: numPop 3.6s ease-in-out 0.6s infinite; transform-box: fill-box; transform-origin: center; }
+    .roll3 { animation: numPop 3.6s ease-in-out 1.2s infinite; transform-box: fill-box; transform-origin: center; }
+    .roll4 { animation: numPop 3.6s ease-in-out 1.8s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes hi { 0%,75%,100% { stroke-opacity: 0.22; } 12%,26% { stroke-opacity: 0.95; } }
+    @keyframes barRun { 0% { transform: translateX(-180px); } 100% { transform: translateX(1240px); } }
+    @keyframes numPulse { 0%,100% { transform: translateY(0px) scale(1); } 50% { transform: translateY(-2px) scale(1.07); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="154" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="154" rx="22" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="152" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.4"/>
+
+  <!-- 6 cards: width 182, gap 12 => 6*182 + 5*12 = 1152, start x = 24 -->
+
+  <!-- 1: 7 Studio Spaces -->
+  <g transform="translate(24, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#C8FF00" stroke-width="1.3" class="s1"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#C8FF00" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#C8FF00" stroke-width="2" fill="none" stroke-linecap="round">
+      <circle cx="10" cy="10" r="8"/><circle cx="10" cy="10" r="2.5"/>
+    </g>
+    <g transform="translate(91, 68)">
+      <text x="0" y="0" text-anchor="middle" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="34" font-weight="900" class="roll1" filter="url(#glow)">7</text>
+    </g>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Studio Spaces</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">1 floating dock</text>
+  </g>
+
+  <!-- 2: 4 Decode Languages -->
+  <g transform="translate(218, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#FF2E93" stroke-width="1.3" class="s2"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#FF2E93" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#FF2E93" stroke-width="2" fill="none" stroke-linecap="round">
+      <circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2a12 12 0 0 1 0 16M10 2a12 12 0 0 0 0 16"/>
+    </g>
+    <g transform="translate(91, 68)">
+      <text x="0" y="0" text-anchor="middle" fill="#FF2E93" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="34" font-weight="900" class="roll2" filter="url(#glow)">4</text>
+    </g>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Decode Languages</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">Hinglish · EN · HI · MR</text>
+  </g>
+
+  <!-- 3: 5 Music Catalogs -->
+  <g transform="translate(412, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#00F0FF" stroke-width="1.3" class="s3"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#00F0FF" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#00F0FF" stroke-width="2" fill="none" stroke-linecap="round">
+      <circle cx="9" cy="9" r="6"/><line x1="14" y1="14" x2="19" y2="19"/>
+    </g>
+    <g transform="translate(91, 68)">
+      <text x="0" y="0" text-anchor="middle" fill="#00F0FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="34" font-weight="900" class="roll3" filter="url(#glow)">5</text>
+    </g>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Music Catalogs</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">iTunes · LRCLIB · YT</text>
+  </g>
+
+  <!-- 4: 3 Beat Loops -->
+  <g transform="translate(606, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#FF9500" stroke-width="1.3" class="s4"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#FF9500" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#FF9500" stroke-width="2" fill="none" stroke-linecap="round">
+      <rect x="6" y="2" width="8" height="11" rx="4"/><path d="M3 10a7 7 0 0 0 14 0M10 17v3"/>
+    </g>
+    <g transform="translate(91, 68)">
+      <text x="0" y="0" text-anchor="middle" fill="#FF9500" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="34" font-weight="900" class="roll4" filter="url(#glow)">3</text>
+    </g>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Cypher Beats</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">Boom Bap · Trap · Drill</text>
+  </g>
+
+  <!-- 5: 1080x1920 Bar Cards -->
+  <g transform="translate(800, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#A855F7" stroke-width="1.3" class="s5"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#A855F7" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#A855F7" stroke-width="2" fill="none" stroke-linecap="round">
+      <rect x="4" y="2" width="12" height="18" rx="2.5"/><line x1="8" y1="17" x2="12" y2="17"/>
+    </g>
+    <text x="91" y="66" text-anchor="middle" fill="#D8B4FE" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="25" font-weight="900" filter="url(#glow)">1080×1920</text>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Story Bar Cards</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">Neon · Sticker · Press</text>
+  </g>
+
+  <!-- 6: 0 API Keys in Browser -->
+  <g transform="translate(994, 18)">
+    <rect width="182" height="118" rx="16" fill="url(#card)" stroke="#34D399" stroke-width="1.3" class="s6"/>
+    <rect x="18" y="0" width="146" height="3" rx="1.5" fill="#34D399" opacity="0.85"/>
+    <g transform="translate(20, 18)" stroke="#34D399" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M10 2l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V5l7-3z"/>
+    </g>
+    <g transform="translate(91, 68)">
+      <text x="0" y="0" text-anchor="middle" fill="#34D399" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="34" font-weight="900" class="roll2" filter="url(#glow)">0</text>
+    </g>
+    <text x="91" y="92" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Keys in Browser</text>
+    <text x="91" y="108" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">100% server-side AI</text>
+  </g>
+
+  <!-- Sweeping neon progress shimmer along bottom -->
+  <g opacity="0.7">
+    <rect x="0" y="150" width="160" height="3" rx="1.5" fill="#C8FF00" class="bar-sweep"/>
+  </g>
+</svg>

@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="BARCODE Guess the Bar daily 3-round hip-hop game cycling through Fill the Blank, Who Said It, and Decode It with flickering streak flame and Wordle share grid">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191433" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0B081B" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="55%" stop-color="#FF9500"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .flame-flick { animation: flick 0.8s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+    .r1 { animation: sc1 12s ease-in-out infinite; }
+    .r2 { animation: sc2 12s ease-in-out infinite; }
+    .r3 { animation: sc3 12s ease-in-out infinite; }
+    .step-pill { animation: stepSlide 12s cubic-bezier(0.65,0,0.35,1) infinite; }
+    .tap-ring { animation: tapOut 4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .grid-r1 { animation: gr1 12s ease-out infinite; }
+    .grid-r2 { animation: gr2 12s ease-out infinite; }
+    .grid-r3 { animation: gr3 12s ease-out infinite; }
+    .share-pulse { animation: sp 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes flick { 0%,100% { transform: scaleY(1) rotate(-2deg); } 50% { transform: scaleY(1.14) rotate(2deg); } }
+    @keyframes stepSlide {
+      0%,29% { transform: translateX(0px); }
+      33%,62% { transform: translateX(176px); }
+      66%,95% { transform: translateX(352px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes sc1 { 0%,30% { opacity:1; } 33%,97% { opacity:0; } 100% { opacity:1; } }
+    @keyframes sc2 { 0%,31% { opacity:0; } 34%,63% { opacity:1; } 66%,100% { opacity:0; } }
+    @keyframes sc3 { 0%,64% { opacity:0; } 67%,97% { opacity:1; } 100% { opacity:0; } }
+    @keyframes tapOut { 0%,20% { transform: scale(0.2); opacity: 0; } 35% { opacity: 0.95; } 70%,100% { transform: scale(2.1); opacity: 0; } }
+    @keyframes gr1 { 0%,10% { opacity:0.2; } 22%,95% { opacity:1; } 100% { opacity:0.2; } }
+    @keyframes gr2 { 0%,42% { opacity:0.2; } 54%,95% { opacity:1; } 100% { opacity:0.2; } }
+    @keyframes gr3 { 0%,74% { opacity:0.2; } 85%,95% { opacity:1; } 100% { opacity:0.2; } }
+    @keyframes sp { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Header + Streak Flame + Round Stepper -->
+  <g transform="translate(32, 22)">
+    <text x="0" y="30" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="24" font-weight="900">Guess the <tspan fill="#00F0FF">Bar</tspan></text>
+    <!-- Streak Badge -->
+    <g transform="translate(194, 4)">
+      <rect width="150" height="36" rx="18" fill="#FF9500" fill-opacity="0.16" stroke="#FF9500" stroke-opacity="0.6"/>
+      <g transform="translate(16, 6)">
+        <path d="M9 22c-5 0-8-3.6-8-8.2C1 9.5 4.8 6.4 8.5 1c.7 3.8 3.2 5.4 5 7.4 1.6 1.8 2.5 3.6 2.5 5.6 0 4.6-3 8-7 8z" fill="url(#flame)" class="flame-flick"/>
+      </g>
+      <text x="86" y="23" text-anchor="middle" fill="#FDE047" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">7 DAY STREAK</text>
+    </g>
+
+    <!-- 3-Round Stepper Rail -->
+    <g transform="translate(598, 2)">
+      <rect width="538" height="40" rx="20" fill="#0A0718" stroke="#FFFFFF" stroke-opacity="0.13"/>
+      <g class="step-pill">
+        <rect x="4" y="4" width="174" height="32" rx="16" fill="#00F0FF" filter="url(#glow)"/>
+      </g>
+      <text x="91" y="25" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">1 · Fill the Blank</text>
+      <text x="267" y="25" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">2 · Who Said It?</text>
+      <text x="443" y="25" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">3 · Decode It</text>
+      <text x="91" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r1">1 · Fill the Blank</text>
+      <text x="267" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r2">2 · Who Said It?</text>
+      <text x="443" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r3">3 · Decode It</text>
+      <text x="91" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r1">1 · Fill the Blank</text>
+      <text x="267" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r2">2 · Who Said It?</text>
+      <text x="443" y="25" text-anchor="middle" fill="#06040D" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900" class="r3">3 · Decode It</text>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT MAIN STAGE: 3 CYCLING ROUNDS (x=32, w=746) ==================== -->
+  <g transform="translate(32, 82)">
+    <rect width="746" height="390" rx="20" fill="url(#glass)" stroke="#00F0FF" stroke-opacity="0.4" stroke-width="1.4"/>
+
+    <!-- ROUND 1: FILL THE BLANK -->
+    <g class="r1" transform="translate(28, 28)">
+      <rect width="154" height="26" rx="13" fill="#00F0FF" fill-opacity="0.16" stroke="#00F0FF" stroke-opacity="0.6"/>
+      <text x="77" y="17" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">ROUND 1 OF 3</text>
+      <text x="690" y="18" text-anchor="end" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">Khatta Flow · Seedhe Maut</text>
+
+      <rect y="46" width="690" height="100" rx="16" fill="#0B081B" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="345" y="88" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="15">Complete the bar to lock the rhyme scheme:</text>
+      <text x="345" y="124" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="25" font-weight="900">&quot;Har bar mein raaz, har line mein <tspan fill="#C8FF00">____</tspan>&quot;</text>
+
+      <!-- 4 Answer Buttons (2x2) -->
+      <g transform="translate(0, 168)">
+        <rect width="335" height="68" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="167" y="40" text-anchor="middle" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">A)  bold</text>
+
+        <!-- Correct Answer Tapped in Acid Lime -->
+        <rect x="355" y="0" width="335" height="68" rx="14" fill="#C8FF00" filter="url(#glow)"/>
+        <text x="522" y="40" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">B)  gold   ✓</text>
+        <circle cx="522" cy="34" r="16" fill="none" stroke="#06040D" stroke-width="2.5" class="tap-ring"/>
+
+        <rect y="84" width="335" height="68" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="167" y="124" text-anchor="middle" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">C)  sold</text>
+
+        <rect x="355" y="84" width="335" height="68" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="522" y="124" text-anchor="middle" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="800">D)  hold</text>
+      </g>
+    </g>
+
+    <!-- ROUND 2: WHO SAID IT? -->
+    <g class="r2" transform="translate(28, 28)">
+      <rect width="154" height="26" rx="13" fill="#FF2E93" fill-opacity="0.18" stroke="#FF2E93" stroke-opacity="0.6"/>
+      <text x="77" y="17" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">ROUND 2 OF 3</text>
+      <text x="690" y="18" text-anchor="end" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">WHO SAID IT?</text>
+
+      <rect y="46" width="690" height="100" rx="16" fill="#0B081B" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="345" y="86" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="15">Which artist dropped this punchline?</text>
+      <text x="345" y="122" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="25" font-weight="900">&quot;Mic pe aag, mera flow hai cold&quot;</text>
+
+      <!-- 2 Artist Avatar Cards -->
+      <g transform="translate(0, 168)">
+        <rect width="335" height="152" rx="18" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-width="2" filter="url(#glow)"/>
+        <circle cx="167" cy="56" r="32" fill="#C8FF00"/>
+        <text x="167" y="65" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="20" font-weight="900">SM</text>
+        <text x="167" y="114" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">Seedhe Maut  ✓</text>
+        <text x="167" y="135" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11">NEW DELHI · DUO</text>
+
+        <rect x="355" y="0" width="335" height="152" rx="18" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <circle cx="522" cy="56" r="32" fill="#A855F7"/>
+        <text x="522" y="65" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="20" font-weight="900">K$</text>
+        <text x="522" y="114" text-anchor="middle" fill="#E8E4F8" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">KR$NA</text>
+        <text x="522" y="135" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">GURUGRAM · LYRICIST</text>
+      </g>
+    </g>
+
+    <!-- ROUND 3: DECODE IT -->
+    <g class="r3" transform="translate(28, 28)">
+      <rect width="154" height="26" rx="13" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7" stroke-opacity="0.65"/>
+      <text x="77" y="17" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">ROUND 3 OF 3</text>
+      <text x="690" y="18" text-anchor="end" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">DECODE THE DOUBLE MEANING</text>
+
+      <rect y="46" width="690" height="86" rx="16" fill="#0B081B" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="345" y="100" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="24" font-weight="900">&quot;Beat pe chalti meri soch ki rail&quot;</text>
+
+      <g transform="translate(0, 150)">
+        <rect width="690" height="50" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.13"/>
+        <text x="20" y="30" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">1. Literally riding a metro train while recording a beat</text>
+
+        <rect y="62" width="690" height="52" rx="13" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF" stroke-width="1.8" filter="url(#glow)"/>
+        <text x="20" y="93" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="800">2. Unstoppable train-of-thought cadence locked tightly onto the rhythm tracks  ✓</text>
+
+        <rect y="126" width="690" height="50" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.13"/>
+        <text x="20" y="156" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">3. Taking a break from writing new studio verses</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: WORDLE SHARE GRID (x=800, w=368) ==================== -->
+  <g transform="translate(800, 82)">
+    <rect width="368" height="390" rx="20" fill="url(#glass)" stroke="#C8FF00" stroke-opacity="0.4" stroke-width="1.4"/>
+    <text x="24" y="38" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">Daily Share Card</text>
+    <text x="344" y="38" text-anchor="end" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">BARCODE #142</text>
+
+    <!-- 3x5 Wordle-style neon tile grid filling row by row -->
+    <g transform="translate(36, 68)">
+      <!-- Row 1 -->
+      <g class="grid-r1">
+        <rect x="0" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="60" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="120" y="0" width="52" height="52" rx="10" fill="#FF9500"/>
+        <rect x="180" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="240" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+      </g>
+      <!-- Row 2 -->
+      <g class="grid-r2" transform="translate(0, 62)">
+        <rect x="0" y="0" width="52" height="52" rx="10" fill="#FF9500"/>
+        <rect x="60" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="120" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="180" y="0" width="52" height="52" rx="10" fill="#2A2242"/>
+        <rect x="240" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+      </g>
+      <!-- Row 3 -->
+      <g class="grid-r3" transform="translate(0, 124)">
+        <rect x="0" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="60" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="120" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="180" y="0" width="52" height="52" rx="10" fill="#C8FF00"/>
+        <rect x="240" y="0" width="52" height="52" rx="10" fill="#00F0FF"/>
+      </g>
+    </g>
+
+    <text x="184" y="284" text-anchor="middle" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">3 / 3 · BAR GOD</text>
+    <text x="184" y="306" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">Generated from your analyzed catalog</text>
+
+    <g transform="translate(36, 326)">
+      <g class="share-pulse">
+        <rect width="296" height="44" rx="22" fill="#C8FF00" filter="url(#glow)"/>
+        <text x="148" y="27" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="14" font-weight="900">Copy Wordle Share Grid</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Floating Dock with Game Active -->
+  <g transform="translate(270, 492)">
+    <rect width="660" height="50" rx="25" fill="#140E28" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="54" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Studio</text>
+    <text x="146" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Shows</text>
+    <text x="236" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Vault</text>
+    <rect x="280" y="6" width="92" height="38" rx="19" fill="#C8FF00"/>
+    <text x="326" y="30" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Game</text>
+    <text x="414" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Versus</text>
+    <text x="506" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Cypher</text>
+    <text x="600" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Slang</text>
+  </g>
+</svg>

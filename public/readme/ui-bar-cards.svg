@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" width="1200" height="610" role="img" aria-label="BARCODE 1080x1920 Story Bar Cards studio featuring Neon, Sticker, and Newspaper-Cut styles with animated style switching">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="neonBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8FF00"/>
+      <stop offset="50%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="neonCardBg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1D0E36"/>
+      <stop offset="55%" stop-color="#0C071B"/>
+      <stop offset="100%" stop-color="#1A0926"/>
+    </linearGradient>
+    <linearGradient id="stickerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#160B28"/>
+      <stop offset="100%" stop-color="#090514"/>
+    </linearGradient>
+    <linearGradient id="paperBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2ECE1"/>
+      <stop offset="100%" stop-color="#DFD5C3"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <pattern id="paperDots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#000000" fill-opacity="0.09"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    /* Active style pill glides across 3 tabs (140px pitch) over 9s */
+    .tab-pill { animation: tabSlide 9s cubic-bezier(0.65,0,0.35,1) infinite; }
+    .c1 { animation: lift1 9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .c2 { animation: lift2 9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .c3 { animation: lift3 9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .btn-pulse { animation: pul 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .tb1 { animation: tbA 9s infinite; }
+    .tb2 { animation: tbB 9s infinite; }
+    .tb3 { animation: tbC 9s infinite; }
+    @keyframes tbA { 0%,29% { opacity:1; } 33%,96% { opacity:0; } 100% { opacity:1; } }
+    @keyframes tbB { 0%,30% { opacity:0; } 34%,62% { opacity:1; } 66%,100% { opacity:0; } }
+    @keyframes tbC { 0%,63% { opacity:0; } 67%,95% { opacity:1; } 100% { opacity:0; } }
+    @keyframes tabSlide {
+      0%, 28%   { transform: translateX(0px); }
+      33%, 61%  { transform: translateX(142px); }
+      66%, 94%  { transform: translateX(284px); }
+      100%      { transform: translateX(0px); }
+    }
+    @keyframes lift1 { 0%,28% { transform: translateY(-10px) scale(1.03); } 36%,94% { transform: translateY(4px) scale(0.98); } 100% { transform: translateY(-10px) scale(1.03); } }
+    @keyframes lift2 { 0%,29% { transform: translateY(4px) scale(0.98); } 34%,61% { transform: translateY(-10px) scale(1.03); } 68%,100% { transform: translateY(4px) scale(0.98); } }
+    @keyframes lift3 { 0%,62% { transform: translateY(4px) scale(0.98); } 67%,94% { transform: translateY(-10px) scale(1.03); } 100% { transform: translateY(4px) scale(0.98); } }
+    @keyframes pul { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="610" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="610" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="608" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Modal Header -->
+  <g transform="translate(34, 24)">
+    <rect width="1132" height="64" rx="18" fill="#140E28" fill-opacity="0.9" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="24" y="31" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">1080×1920 Story Bar Card Studio</text>
+    <text x="24" y="50" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11">Long-press any lyric or press [S] · Auto-tinted from album art</text>
+
+    <!-- 3 Style Switcher Tabs -->
+    <g transform="translate(454, 11)">
+      <rect width="432" height="42" rx="21" fill="#080512" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <g class="tab-pill">
+        <rect x="4" y="4" width="138" height="34" rx="17" fill="#C8FF00" filter="url(#glow)"/>
+      </g>
+      <text x="73" y="26" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Neon</text>
+      <text x="215" y="26" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Sticker</text>
+      <text x="357" y="26" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Newspaper-Cut</text>
+      <text x="73" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb1">Neon</text>
+      <text x="215" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb2">Sticker</text>
+      <text x="357" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb3">Newspaper-Cut</text>
+      <text x="73" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb1">Neon</text>
+      <text x="215" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb2">Sticker</text>
+      <text x="357" y="26" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900" class="tb3">Newspaper-Cut</text>
+    </g>
+
+    <!-- Export Buttons -->
+    <g transform="translate(904, 13)">
+      <g class="btn-pulse">
+        <rect width="106" height="38" rx="19" fill="#C8FF00"/>
+        <text x="53" y="24" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="900">Share Story</text>
+      </g>
+      <rect x="114" y="0" width="98" height="38" rx="19" fill="#00F0FF" fill-opacity="0.14" stroke="#00F0FF" stroke-opacity="0.6"/>
+      <text x="163" y="24" text-anchor="middle" fill="#7CF7FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">PNG 1080p</text>
+    </g>
+  </g>
+
+  <!-- ==================== 3 STORY CARDS (9:16 ratio: 270x456 each) ==================== -->
+
+  <!-- CARD 1: NEON STYLE (x=114, y=116) -->
+  <g transform="translate(114, 118)">
+    <g class="c1">
+      <rect width="276" height="456" rx="28" fill="url(#neonCardBg)" stroke="url(#neonBorder)" stroke-width="2.6" filter="url(#glow)"/>
+      <rect x="20" y="24" width="84" height="24" rx="12" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+      <text x="62" y="40" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">NEON</text>
+      <text x="254" y="40" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">9:16</text>
+
+      <!-- Track header -->
+      <rect x="20" y="64" width="44" height="44" rx="10" fill="url(#neonBorder)"/>
+      <text x="42" y="91" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">SM</text>
+      <text x="76" y="83" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">Khatta Flow</text>
+      <text x="76" y="101" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Seedhe Maut</text>
+
+      <!-- Glowing Quote -->
+      <text x="22" y="162" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="40" font-weight="900">&#x201C;</text>
+      <text x="22" y="198" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="25" font-weight="900">Mic pe <tspan fill="#FF2E93">aag</tspan>,</text>
+      <text x="22" y="232" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="25" font-weight="900">mera flow hai</text>
+      <text x="22" y="266" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="28" font-weight="900">COLD.&#x201D;</text>
+
+      <!-- Decoded caption -->
+      <rect x="20" y="294" width="236" height="72" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="32" y="316" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="800">DECODED · HINGLISH</text>
+      <text x="32" y="336" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Fire vs ice contrast flex —</text>
+      <text x="32" y="353" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">high heat, icy composure.</text>
+
+      <rect x="20" y="380" width="76" height="24" rx="12" fill="#FF2E93" fill-opacity="0.22" stroke="#FF2E93" stroke-opacity="0.65"/>
+      <text x="58" y="396" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">#FLEX</text>
+
+      <!-- Watermark -->
+      <line x1="20" y1="418" x2="256" y2="418" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="138" y="440" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="13" font-weight="900" letter-spacing="2">BAR<tspan fill="#C8FF00">CODE</tspan></text>
+    </g>
+  </g>
+
+  <!-- CARD 2: STICKER STYLE (x=462, y=118) -->
+  <g transform="translate(462, 118)">
+    <g class="c2">
+      <rect width="276" height="456" rx="28" fill="url(#stickerBg)" stroke="#FF2E93" stroke-width="2.4"/>
+      <rect x="20" y="24" width="94" height="24" rx="12" fill="#FF2E93" fill-opacity="0.22" stroke="#FF2E93" stroke-opacity="0.7"/>
+      <text x="67" y="40" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">STICKER</text>
+      <text x="254" y="40" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">1080×1920</text>
+
+      <!-- Tilted Neo-Zine Sticker Blocks -->
+      <g transform="rotate(-4 138 148)">
+        <rect x="24" y="106" width="224" height="54" rx="12" fill="#C8FF00"/>
+        <text x="136" y="141" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">HAR BAR MEIN</text>
+      </g>
+      <g transform="rotate(3 138 206)">
+        <rect x="34" y="170" width="212" height="54" rx="12" fill="#FF2E93"/>
+        <text x="140" y="205" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="23" font-weight="900">RAAZ, HAR LINE</text>
+      </g>
+      <g transform="rotate(-2.5 138 268)">
+        <rect x="44" y="234" width="188" height="54" rx="12" fill="#00F0FF"/>
+        <text x="138" y="269" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="23" font-weight="900">MEIN GOLD!</text>
+      </g>
+
+      <!-- Sticker Stamp Badge -->
+      <g transform="rotate(6 206 334)">
+        <rect x="146" y="314" width="106" height="32" rx="16" fill="#A855F7"/>
+        <text x="199" y="335" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">MULTISYLLABIC</text>
+      </g>
+
+      <text x="24" y="376" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800">Seedhe Maut · Khatta Flow</text>
+      <text x="24" y="395" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5">2× tap saved · Story ready</text>
+
+      <line x1="20" y1="418" x2="256" y2="418" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="138" y="440" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="13" font-weight="900" letter-spacing="2">BAR<tspan fill="#FF2E93">CODE</tspan></text>
+    </g>
+  </g>
+
+  <!-- CARD 3: NEWSPAPER-CUT STYLE (x=810, y=118) -->
+  <g transform="translate(810, 118)">
+    <g class="c3">
+      <rect width="276" height="456" rx="28" fill="url(#paperBg)" stroke="#00F0FF" stroke-width="2.4"/>
+      <rect width="276" height="456" rx="28" fill="url(#paperDots)"/>
+
+      <!-- Newspaper Masthead -->
+      <line x1="20" y1="26" x2="256" y2="26" stroke="#111111" stroke-width="2.5"/>
+      <text x="138" y="45" text-anchor="middle" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="900" letter-spacing="2">THE BARCODE PRESS</text>
+      <line x1="20" y1="53" x2="256" y2="53" stroke="#111111" stroke-width="1"/>
+      <text x="22" y="69" fill="#44403C" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">EDITION 2026 · DESI HIP-HOP</text>
+
+      <!-- Ransom-Cut Blocks -->
+      <g transform="rotate(-3 72 132)">
+        <rect x="24" y="106" width="96" height="44" fill="#111111"/>
+        <text x="72" y="136" text-anchor="middle" fill="#F2ECE1" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">GALI SE</text>
+      </g>
+      <g transform="rotate(2.5 190 132)">
+        <rect x="130" y="104" width="122" height="46" fill="#C8FF00" stroke="#111111" stroke-width="2"/>
+        <text x="191" y="135" text-anchor="middle" fill="#111111" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">UTHKE,</text>
+      </g>
+      <g transform="rotate(2 94 192)">
+        <rect x="26" y="168" width="136" height="44" fill="#FF2E93"/>
+        <text x="94" y="198" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="21" font-weight="900">AB STAGE</text>
+      </g>
+      <g transform="rotate(-4 206 196)">
+        <rect x="172" y="170" width="80" height="44" fill="#111111"/>
+        <text x="212" y="199" text-anchor="middle" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">PE</text>
+      </g>
+      <g transform="rotate(-1.5 138 256)">
+        <rect x="44" y="232" width="188" height="48" fill="#111111"/>
+        <text x="138" y="265" text-anchor="middle" fill="#F2ECE1" font-family="Georgia, serif" font-size="28" font-weight="900" letter-spacing="3">NAAM.</text>
+      </g>
+
+      <!-- Vintage Column Note -->
+      <rect x="22" y="302" width="232" height="72" fill="#111111" fill-opacity="0.08" stroke="#111111" stroke-dasharray="4 3"/>
+      <text x="32" y="324" fill="#111111" font-family="Georgia, serif" font-size="12" font-weight="700">Breakdown Note:</text>
+      <text x="32" y="344" fill="#292524" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Street hustle to main-stage legacy</text>
+      <text x="32" y="361" fill="#292524" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">told in one razor-sharp couplet.</text>
+
+      <!-- Red Ink Stamp -->
+      <g transform="rotate(-8 138 416)">
+        <rect x="66" y="400" width="144" height="28" rx="4" fill="none" stroke="#E11D48" stroke-width="2"/>
+        <text x="138" y="419" text-anchor="middle" fill="#E11D48" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900" letter-spacing="1.5">BARCODE VERIFIED</text>
+      </g>
+    </g>
+  </g>
+</svg>

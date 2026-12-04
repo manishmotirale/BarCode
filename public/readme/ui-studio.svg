@@ -1,0 +1,398 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="BARCODE Studio live UI mockup showing Now Playing synced audio player, moving active lyric highlight with rhyme chips, AI bar decode panel, and floating glass dock">
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="48%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="14%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06040D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowL" cx="88%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06040D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="50%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#06040D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1B1334" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0B0718" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="activeBarBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FF2E93" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="albumArt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="52%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#C8FF00"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#C8FF00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="limeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="winClip">
+      <rect x="0" y="0" width="1200" height="720" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .vinyl-spin { animation: spin 7s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .caret { animation: blink 0.8s steps(1) infinite; }
+    .sync-dot { animation: dotP 1.4s ease-in-out infinite; }
+    .eq1 { animation: eq 0.72s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq2 { animation: eq 0.62s ease-in-out 0.12s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq3 { animation: eq 0.82s ease-in-out 0.24s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq4 { animation: eq 0.68s ease-in-out 0.36s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq5 { animation: eq 0.78s ease-in-out 0.48s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq6 { animation: eq 0.64s ease-in-out 0.60s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq7 { animation: eq 0.74s ease-in-out 0.72s infinite; transform-box: fill-box; transform-origin: bottom; }
+
+    /* Highlight box smoothly steps down through 6 lyric rows (68px each) over 12s */
+    .lyric-mover { animation: stepBars 12s cubic-bezier(0.65,0,0.35,1) infinite; }
+    .tap-ring { animation: tapPop 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .prog-dot { animation: progMove 12s linear infinite; }
+    .prog-fill { animation: progScale 12s linear infinite; transform-box: fill-box; transform-origin: left; }
+    .shimmer-run { animation: shim 2.4s linear infinite; }
+
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes dotP { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+    @keyframes stepBars {
+      0%, 13%   { transform: translateY(0px); }
+      17%, 30%  { transform: translateY(68px); }
+      34%, 47%  { transform: translateY(136px); }
+      51%, 64%  { transform: translateY(204px); }
+      68%, 81%  { transform: translateY(272px); }
+      85%, 97%  { transform: translateY(340px); }
+      100%      { transform: translateY(0px); }
+    }
+    @keyframes tapPop { 0% { transform: scale(0.3); opacity: 0.9; } 100% { transform: scale(2.1); opacity: 0; } }
+    @keyframes progMove { 0% { transform: translateX(0px); } 100% { transform: translateX(226px); } }
+    @keyframes progScale { 0% { transform: scaleX(0.18); } 100% { transform: scaleX(1); } }
+    @keyframes shim { 0% { transform: translateX(-140px); } 100% { transform: translateX(340px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#winClip)">
+    <!-- Backdrop -->
+    <rect width="1200" height="720" fill="url(#stageBg)"/>
+    <rect width="1200" height="720" fill="url(#glowP)"/>
+    <rect width="1200" height="720" fill="url(#glowL)"/>
+    <rect width="1200" height="720" fill="url(#glowV)"/>
+    <rect width="1200" height="720" fill="url(#dots)"/>
+
+    <!-- Browser Chrome Bar -->
+    <rect x="0" y="0" width="1200" height="42" fill="#0A0716" fill-opacity="0.92"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="24" cy="21" r="6" fill="#FF5F56"/>
+    <circle cx="44" cy="21" r="6" fill="#FFBD2E"/>
+    <circle cx="64" cy="21" r="6" fill="#27C93F"/>
+    <rect x="380" y="9" width="440" height="24" rx="12" fill="#16102A" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="398" cy="21" r="4" fill="#C8FF00"/>
+    <text x="600" y="25" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5">localhost:3000  ·  BARCODE Studio</text>
+    <rect x="1086" y="10" width="94" height="22" rx="11" fill="#C8FF00" fill-opacity="0.14" stroke="#C8FF00" stroke-opacity="0.45"/>
+    <text x="1133" y="25" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">AUTO-THEME</text>
+
+    <!-- Top Studio Bar: Logo + Spotlight Search + Mode Chips -->
+    <g transform="translate(26, 56)">
+      <!-- Brand Box -->
+      <rect x="0" y="0" width="42" height="38" rx="11" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.15"/>
+      <g transform="translate(5, 6) scale(0.9)">
+        <rect x="1.5" y="6" width="2.2" height="16" rx="1" fill="#F7F6FF"/>
+        <rect x="5.5" y="10" width="1.5" height="8" rx="0.7" fill="#FF2E93"/>
+        <rect x="9" y="4" width="2.6" height="20" rx="1.2" fill="#F7F6FF"/>
+        <rect x="13.6" y="8" width="1.5" height="12" rx="0.7" fill="#B4ADC9"/>
+        <rect x="17" y="1.5" width="3" height="25" rx="1.2" fill="#C8FF00"/>
+        <rect x="22" y="7" width="1.6" height="14" rx="0.8" fill="#00F0FF"/>
+        <rect x="25.4" y="4.5" width="2.5" height="19" rx="1.1" fill="#F7F6FF"/>
+        <rect x="29.8" y="10" width="1.5" height="8" rx="0.7" fill="#A855F7"/>
+        <rect x="32.6" y="6" width="2.2" height="16" rx="1" fill="#F7F6FF"/>
+      </g>
+      <text x="52" y="25" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="20" font-weight="900" letter-spacing="-0.5">BAR<tspan fill="#C8FF00" font-weight="900" text-decoration="underline">CODE</tspan></text>
+
+      <!-- Spotlight Search Ring -->
+      <rect x="210" y="-2" width="590" height="42" rx="21" fill="#130D26" fill-opacity="0.85" stroke="#C8FF00" stroke-opacity="0.55" stroke-width="1.4"/>
+      <circle cx="234" cy="18" r="6" fill="none" stroke="#C8FF00" stroke-width="2"/>
+      <line x1="239" y1="23" x2="243" y2="27" stroke="#C8FF00" stroke-width="2" stroke-linecap="round"/>
+      <text x="256" y="23" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">Khatta Flow — Seedhe Maut</text>
+      <rect x="448" y="10" width="2.5" height="18" rx="1" fill="#C8FF00" class="caret"/>
+      <rect x="668" y="6" width="120" height="26" rx="13" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.45"/>
+      <text x="728" y="23" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">5 CATALOGS</text>
+
+      <!-- Quick Hot Drops Chips -->
+      <rect x="820" y="5" width="96" height="28" rx="14" fill="#FF2E93" fill-opacity="0.16" stroke="#FF2E93" stroke-opacity="0.55"/>
+      <text x="868" y="23" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">HOT DROPS</text>
+      <rect x="926" y="5" width="110" height="28" rx="14" fill="#00F0FF" fill-opacity="0.14" stroke="#00F0FF" stroke-opacity="0.5"/>
+      <text x="981" y="23" text-anchor="middle" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">KARAOKE [F]</text>
+      <rect x="1046" y="5" width="102" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="1097" y="23" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">SHORTCUTS ?</text>
+    </g>
+
+    <!-- ==================== LEFT COLUMN: NOW PLAYING (x=26, w=292) ==================== -->
+    <g transform="translate(26, 114)">
+      <rect width="292" height="512" rx="20" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.3"/>
+      <line x1="20" y1="1.5" x2="272" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.16"/>
+
+      <!-- Spinning Vinyl peeking behind Album Art -->
+      <g transform="translate(136, 32)">
+        <g class="vinyl-spin">
+          <circle cx="58" cy="58" r="54" fill="#0A0812" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+          <circle cx="58" cy="58" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1"/>
+          <circle cx="58" cy="58" r="32" fill="none" stroke="#C8FF00" stroke-opacity="0.24" stroke-width="1"/>
+          <circle cx="58" cy="58" r="18" fill="#FF2E93"/>
+          <circle cx="58" cy="58" r="5" fill="#06040D"/>
+          <line x1="58" y1="6" x2="58" y2="20" stroke="#C8FF00" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- Album Art Cover -->
+      <rect x="28" y="24" width="136" height="136" rx="16" fill="url(#albumArt)" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.3"/>
+      <circle cx="96" cy="92" r="34" fill="#06040D" fill-opacity="0.35" stroke="#C8FF00" stroke-opacity="0.6" stroke-width="2"/>
+      <text x="96" y="99" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">SM</text>
+      <rect x="38" y="34" width="60" height="20" rx="10" fill="#06040D" fill-opacity="0.72" stroke="#00F0FF" stroke-opacity="0.75"/>
+      <text x="68" y="48" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="800">SYNCED</text>
+
+      <!-- Track Title & Artist -->
+      <text x="24" y="192" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="21" font-weight="900">Khatta Flow</text>
+      <text x="24" y="213" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">Seedhe Maut · Desi Hip-Hop</text>
+
+      <!-- Live Equalizer Strip -->
+      <g transform="translate(24, 232)">
+        <rect x="0" y="0" width="244" height="44" rx="12" fill="#0A0716" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <g transform="translate(18, 8)">
+          <rect x="0" y="2" width="5" height="26" rx="2.5" fill="#FF2E93" class="eq1"/>
+          <rect x="10" y="2" width="5" height="26" rx="2.5" fill="#A855F7" class="eq2"/>
+          <rect x="20" y="2" width="5" height="26" rx="2.5" fill="#00F0FF" class="eq3"/>
+          <rect x="30" y="2" width="5" height="26" rx="2.5" fill="#C8FF00" class="eq4"/>
+          <rect x="40" y="2" width="5" height="26" rx="2.5" fill="#00F0FF" class="eq5"/>
+          <rect x="50" y="2" width="5" height="26" rx="2.5" fill="#FF2E93" class="eq6"/>
+          <rect x="60" y="2" width="5" height="26" rx="2.5" fill="#C8FF00" class="eq7"/>
+        </g>
+        <text x="104" y="20" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">YOUTUBE AUDIO</text>
+        <text x="104" y="34" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="9.5">Full Track · 3:42</text>
+      </g>
+
+      <!-- Progress Bar -->
+      <g transform="translate(24, 294)">
+        <rect x="0" y="6" width="244" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+        <rect x="0" y="6" width="244" height="6" rx="3" fill="url(#progGrad)" class="prog-fill"/>
+        <circle cx="14" cy="9" r="6.5" fill="#C8FF00" class="prog-dot" filter="url(#limeGlow)"/>
+        <text x="0" y="28" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">01:14</text>
+        <text x="244" y="28" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10.5">03:42</text>
+      </g>
+
+      <!-- Transport Controls + Sync ON Toggle -->
+      <g transform="translate(24, 338)">
+        <circle cx="34" cy="24" r="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <polygon points="37,18 28,24 37,30" fill="#B4ADC9"/>
+        <circle cx="96" cy="24" r="24" fill="#C8FF00" filter="url(#limeGlow)"/>
+        <rect x="89" y="15" width="4.5" height="18" rx="2" fill="#06040D"/>
+        <rect x="98.5" y="15" width="4.5" height="18" rx="2" fill="#06040D"/>
+        <circle cx="158" cy="24" r="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <polygon points="155,18 164,24 155,30" fill="#B4ADC9"/>
+
+        <!-- Sync ON pill -->
+        <rect x="184" y="10" width="64" height="28" rx="14" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.7"/>
+        <circle cx="197" cy="24" r="4" fill="#C8FF00" class="sync-dot"/>
+        <text x="225" y="28" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">SYNC</text>
+      </g>
+
+      <!-- Instrumental Intro & Timing Pill -->
+      <g transform="translate(24, 404)">
+        <rect width="244" height="36" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45"/>
+        <text x="122" y="22" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">Instrumental Intro · Vocals in 4s</text>
+      </g>
+      <g transform="translate(24, 452)">
+        <rect width="118" height="34" rx="11" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.13"/>
+        <text x="59" y="21" text-anchor="middle" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">-  +0.0s  +</text>
+        <rect x="126" y="0" width="118" height="34" rx="11" fill="#FF2E93" fill-opacity="0.14" stroke="#FF2E93" stroke-opacity="0.48"/>
+        <text x="185" y="21" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">BAR CARD [S]</text>
+      </g>
+    </g>
+
+    <!-- ==================== CENTRE COLUMN: LIVE SYNCED LYRICS (x=334, w=482) ==================== -->
+    <g transform="translate(334, 114)">
+      <rect width="482" height="512" rx="20" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.3"/>
+      <line x1="20" y1="1.5" x2="462" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.16"/>
+
+      <!-- Lyrics Header -->
+      <text x="22" y="34" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="800">Synced Lyric Sheet</text>
+      <rect x="172" y="17" width="84" height="22" rx="11" fill="#00F0FF" fill-opacity="0.15" stroke="#00F0FF" stroke-opacity="0.55"/>
+      <text x="214" y="32" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">LRC LIVE</text>
+      <text x="460" y="32" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Tap to seek · 2× to Vault</text>
+
+      <!-- Moving Active Lyric Highlight Card (steps down 68px per bar!) -->
+      <g transform="translate(18, 52)">
+        <g class="lyric-mover">
+          <rect x="0" y="0" width="446" height="58" rx="14" fill="url(#activeBarBg)" stroke="#C8FF00" stroke-opacity="0.55" stroke-width="1.4"/>
+          <rect x="0" y="4" width="4.5" height="50" rx="2.2" fill="#C8FF00" filter="url(#limeGlow)"/>
+          <!-- Tap Ripple on active bar -->
+          <circle cx="408" cy="29" r="12" fill="none" stroke="#C8FF00" stroke-width="2" class="tap-ring"/>
+          <circle cx="408" cy="29" r="3.5" fill="#C8FF00"/>
+        </g>
+      </g>
+
+      <!-- 6 Hinglish Sample Bars with Cross-OS-Safe Neon Rhyme Highlights + Right Rhyme Pills -->
+      <!-- Bar 01 (y=52) -->
+      <g transform="translate(32, 52)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">01 · 0:18</text>
+        <text x="0" y="42" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Mic pe <tspan fill="#D8B4FE" font-weight="900">aag</tspan>, mera flow hai <tspan fill="#C8FF00" font-weight="900">cold</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">cold</text>
+        <text x="418" y="41" text-anchor="end" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">A</text>
+      </g>
+
+      <!-- Bar 02 (y=120) -->
+      <g transform="translate(32, 120)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">02 · 0:22</text>
+        <text x="0" y="42" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Har bar mein <tspan fill="#D8B4FE" font-weight="900">raaz</tspan>, har line mein <tspan fill="#C8FF00" font-weight="900">gold</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">gold</text>
+        <text x="418" y="41" text-anchor="end" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">A</text>
+      </g>
+
+      <!-- Bar 03 (y=188) -->
+      <g transform="translate(32, 188)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">03 · 0:26</text>
+        <text x="0" y="42" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Gali se uthke, ab stage pe <tspan fill="#FF79BA" font-weight="900">naam</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#FF2E93" fill-opacity="0.2" stroke="#FF2E93" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">naam</text>
+        <text x="418" y="41" text-anchor="end" fill="#FF2E93" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">B</text>
+      </g>
+
+      <!-- Bar 04 (y=256) -->
+      <g transform="translate(32, 256)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">04 · 0:30</text>
+        <text x="0" y="42" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Shabdon ka khel, yeh mera <tspan fill="#FF79BA" font-weight="900">kaam</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#FF2E93" fill-opacity="0.2" stroke="#FF2E93" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">kaam</text>
+        <text x="418" y="41" text-anchor="end" fill="#FF2E93" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">B</text>
+      </g>
+
+      <!-- Bar 05 (y=324) -->
+      <g transform="translate(32, 324)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">05 · 0:34</text>
+        <text x="0" y="42" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Beat pe chalti meri soch ki <tspan fill="#00F0FF" font-weight="900">rail</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">rail</text>
+        <text x="418" y="41" text-anchor="end" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">C</text>
+      </g>
+
+      <!-- Bar 06 (y=392) -->
+      <g transform="translate(32, 392)">
+        <text x="0" y="22" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">06 · 0:38</text>
+        <text x="0" y="42" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700">Rhyme scheme tight, kabhi hoti na <tspan fill="#00F0FF" font-weight="900">fail</tspan></text>
+        <rect x="330" y="26" width="52" height="22" rx="11" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF" stroke-opacity="0.65"/>
+        <text x="356" y="41" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">fail</text>
+        <text x="418" y="41" text-anchor="end" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="900">C</text>
+      </g>
+
+      <!-- Rhyme Legend Footer -->
+      <line x1="20" y1="468" x2="462" y2="468" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="24" y="492" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Scheme: <tspan fill="#C8FF00" font-weight="900" text-decoration="underline">A A</tspan> <tspan fill="#FF2E93">B B</tspan> <tspan fill="#00F0FF" font-weight="900" text-decoration="underline">C C</tspan>  ·  Internal: <tspan fill="#D8B4FE" font-weight="900" text-decoration="underline">aag ↔ raaz</tspan></text>
+    </g>
+
+    <!-- ==================== RIGHT COLUMN: AI DECODE PANEL (x=832, w=342) ==================== -->
+    <g transform="translate(832, 114)">
+      <rect width="342" height="512" rx="20" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.3"/>
+      <line x1="20" y1="1.5" x2="322" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.16"/>
+
+      <!-- Stage Mode Tabs (Decode / Rhymes / Flow) -->
+      <rect x="18" y="18" width="306" height="36" rx="18" fill="#090614" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <rect x="22" y="22" width="102" height="28" rx="14" fill="#C8FF00"/>
+      <text x="73" y="40" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">Decode</text>
+      <text x="174" y="40" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700">Rhymes</text>
+      <text x="272" y="40" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700">Flow</text>
+
+      <!-- 4-Language Switcher -->
+      <g transform="translate(18, 66)">
+        <rect x="0" y="0" width="84" height="28" rx="14" fill="#FF2E93" fill-opacity="0.22" stroke="#FF2E93" stroke-opacity="0.75"/>
+        <text x="42" y="18" text-anchor="middle" fill="#FF8AC2" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="800">Hinglish</text>
+        <rect x="90" y="0" width="54" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="117" y="18" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">EN</text>
+        <rect x="150" y="0" width="74" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="187" y="18" text-anchor="middle" fill="#B4ADC9" font-family="'Nirmala UI', sans-serif" font-size="11.5" font-weight="700">हिन्दी</text>
+        <rect x="230" y="0" width="76" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+        <text x="268" y="18" text-anchor="middle" fill="#B4ADC9" font-family="'Nirmala UI', sans-serif" font-size="11.5" font-weight="700">मराठी</text>
+      </g>
+
+      <!-- Selected Bar Quote -->
+      <g transform="translate(18, 108)">
+        <rect width="306" height="62" rx="14" fill="#130D26" stroke="#C8FF00" stroke-opacity="0.35"/>
+        <text x="14" y="21" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">BAR 01 · AI DECODED</text>
+        <text x="14" y="45" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="800">&quot;Mic pe aag, mera flow hai cold&quot;</text>
+      </g>
+
+      <!-- Literal Meaning Card -->
+      <g transform="translate(18, 184)">
+        <rect width="306" height="92" rx="14" fill="#0E091E" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <text x="14" y="22" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">LITERAL MEANING</text>
+        <text x="14" y="44" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">Mic pe energy bilkul aag jaisi hai,</text>
+        <text x="14" y="63" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">par delivery ekdum icy &amp; controlled.</text>
+        <text x="14" y="81" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">Cached locally · 0ms replay</text>
+      </g>
+
+      <!-- Deeper Meaning Card -->
+      <g transform="translate(18, 290)">
+        <rect width="306" height="100" rx="14" fill="#FF2E93" fill-opacity="0.08" stroke="#FF2E93" stroke-opacity="0.35"/>
+        <text x="14" y="22" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">DEEPER LAYER &amp; WORDPLAY</text>
+        <text x="14" y="44" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">Fire vs Ice contrast flex — high heat</text>
+        <text x="14" y="63" fill="#E8E4F8" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">bars paired with effortless composure.</text>
+        <rect x="14" y="72" width="122" height="20" rx="10" fill="#FF2E93" fill-opacity="0.22" stroke="#FF2E93" stroke-opacity="0.6"/>
+        <text x="75" y="86" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">ANTITHESIS</text>
+        <rect x="144" y="72" width="66" height="20" rx="10" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.6"/>
+        <text x="177" y="86" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">#FLEX</text>
+      </g>
+
+      <!-- Shimmer Bar & Action Row -->
+      <g transform="translate(18, 404)">
+        <clipPath id="shimClip"><rect width="306" height="28" rx="10"/></clipPath>
+        <rect width="306" height="28" rx="10" fill="#FFFFFF" fill-opacity="0.05"/>
+        <g clip-path="url(#shimClip)">
+          <rect x="0" y="0" width="130" height="28" fill="url(#shimmerGrad)" class="shimmer-run"/>
+        </g>
+        <text x="14" y="18" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10">OpenRouter Free Pool · Gemma 4 31B</text>
+      </g>
+      <g transform="translate(18, 446)">
+        <rect width="148" height="40" rx="12" fill="#C8FF00"/>
+        <text x="74" y="25" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Save to Vault ♥</text>
+        <rect x="158" y="0" width="148" height="40" rx="12" fill="#00F0FF" fill-opacity="0.15" stroke="#00F0FF" stroke-opacity="0.6"/>
+        <text x="232" y="25" text-anchor="middle" fill="#7CF7FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Export Card</text>
+      </g>
+    </g>
+
+    <!-- ==================== BOTTOM FLOATING DOCK ==================== -->
+    <g transform="translate(270, 646)">
+      <rect width="660" height="52" rx="26" fill="#140E28" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.3"/>
+      <rect x="8" y="6" width="94" height="40" rx="20" fill="#C8FF00" filter="url(#limeGlow)"/>
+      <text x="55" y="31" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">Studio</text>
+      <text x="148" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Shows</text>
+      <text x="236" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Vault</text>
+      <text x="322" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Game</text>
+      <text x="412" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Versus</text>
+      <text x="506" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Cypher</text>
+      <text x="600" y="31" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Slang</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="718" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  </g>
+</svg>

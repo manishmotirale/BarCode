@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="BARCODE Cypher Mode freestyle pad with looping Boom Bap Dark Trap and Hard Drill beats, live step sequencer, bilingual rhyme highlighting, and 87 out of 100 AI Punchline Score gauge">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#190C1C"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D1333" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0C0718" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9500"/>
+      <stop offset="55%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#C8FF00"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="typeL1">
+      <rect x="20" y="42" width="0" height="36">
+        <animate attributeName="width" values="0;664;664;0" keyTimes="0;0.24;0.92;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeL2">
+      <rect x="20" y="92" width="0" height="36">
+        <animate attributeName="width" values="0;0;664;664;0" keyTimes="0;0.26;0.54;0.92;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="typeL3">
+      <rect x="20" y="142" width="0" height="36">
+        <animate attributeName="width" values="0;0;664;664;0" keyTimes="0;0.56;0.82;0.92;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .beat-pill { animation: beatSlide 9s cubic-bezier(0.65,0,0.35,1) infinite; }
+    .pad-head { animation: seqRun 2s steps(8) infinite; }
+    .gauge-arc { stroke-dasharray: 440; animation: fillGauge 10s cubic-bezier(0.22,1,0.36,1) infinite; }
+    .caret { animation: blink 0.7s steps(1) infinite; }
+    @keyframes beatSlide {
+      0%,28% { transform: translateX(0px); }
+      33%,61% { transform: translateX(174px); }
+      66%,94% { transform: translateX(348px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes seqRun { 0% { transform: translateX(0px); } 100% { transform: translateX(480px); } }
+    @keyframes fillGauge { 0%,10% { stroke-dashoffset: 440; } 45%,90% { stroke-dashoffset: 57; } 100% { stroke-dashoffset: 440; } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Bar: Beat Loop Switcher + Live 8-Step Sequencer -->
+  <g transform="translate(32, 20)">
+    <!-- 3 Looping Beats Switcher -->
+    <rect width="530" height="48" rx="24" fill="#0B0718" stroke="#FF9500" stroke-opacity="0.45"/>
+    <g class="beat-pill">
+      <rect x="4" y="4" width="172" height="40" rx="20" fill="#FF9500" filter="url(#glow)"/>
+    </g>
+    <text x="90" y="29" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="900">Boom Bap · 90</text>
+    <text x="264" y="29" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">Dark Trap · 140</text>
+    <text x="438" y="29" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">Hard Drill · 144</text>
+
+    <!-- 8-Step Live Beat Pad Sequencer -->
+    <g transform="translate(560, 4)">
+      <rect width="576" height="40" rx="14" fill="#0B0718" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="16" y="25" fill="#FF9500" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LOOP</text>
+      <g transform="translate(76, 7)">
+        <rect x="0" width="50" height="26" rx="6" fill="#FF9500" fill-opacity="0.28" stroke="#FF9500" stroke-opacity="0.5"/>
+        <rect x="60" width="50" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+        <rect x="120" width="50" height="26" rx="6" fill="#FF2E93" fill-opacity="0.24" stroke="#FF2E93" stroke-opacity="0.45"/>
+        <rect x="180" width="50" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+        <rect x="240" width="50" height="26" rx="6" fill="#C8FF00" fill-opacity="0.24" stroke="#C8FF00" stroke-opacity="0.5"/>
+        <rect x="300" width="50" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+        <rect x="360" width="50" height="26" rx="6" fill="#00F0FF" fill-opacity="0.24" stroke="#00F0FF" stroke-opacity="0.5"/>
+        <rect x="420" width="50" height="26" rx="6" fill="#A855F7" fill-opacity="0.24" stroke="#A855F7" stroke-opacity="0.5"/>
+        <!-- Moving Playhead Pad Highlight -->
+        <rect x="0" y="0" width="50" height="26" rx="6" fill="#C8FF00" fill-opacity="0.65" class="pad-head" filter="url(#glow)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Left: Live Freestyle Writing Pad (x=32, w=740) -->
+  <g transform="translate(32, 86)">
+    <rect width="740" height="388" rx="20" fill="url(#glass)" stroke="#FF9500" stroke-opacity="0.42" stroke-width="1.4"/>
+    <text x="24" y="34" fill="#FDBA74" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">FREESTYLE PAD · LIVE BILINGUAL RHYME HIGHLIGHTER</text>
+
+    <!-- Typing Freestyle Bars Box -->
+    <g transform="translate(22, 50)">
+      <rect width="696" height="202" rx="16" fill="#0B0718" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <!-- Line 1 -->
+      <g clip-path="url(#typeL1)">
+        <text x="26" y="64" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="800">Mic pe <tspan fill="#D8B4FE" font-weight="900">aag</tspan>, mera flow hai <tspan fill="#C8FF00" font-weight="900">cold</tspan></text>
+        <rect x="526" y="44" width="144" height="26" rx="13" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.6"/>
+        <text x="598" y="61" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">RHYME A · cold</text>
+      </g>
+      <!-- Line 2 -->
+      <g clip-path="url(#typeL2)">
+        <text x="26" y="114" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="800">Har bar mein <tspan fill="#D8B4FE" font-weight="900">raaz</tspan>, har line mein <tspan fill="#C8FF00" font-weight="900">gold</tspan></text>
+        <rect x="526" y="94" width="144" height="26" rx="13" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.6"/>
+        <text x="598" y="111" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">RHYME A · gold</text>
+      </g>
+      <!-- Line 3 -->
+      <g clip-path="url(#typeL3)">
+        <text x="26" y="164" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="800">Beat drop hote hi, story get <tspan fill="#C8FF00" font-weight="900">told</tspan></text>
+        <rect x="526" y="144" width="144" height="26" rx="13" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00" stroke-opacity="0.6"/>
+        <text x="598" y="161" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">RHYME A · told</text>
+      </g>
+      <rect x="382" y="147" width="3" height="22" rx="1" fill="#C8FF00" class="caret"/>
+    </g>
+
+    <!-- Instant Rhyme Suggestions Strip -->
+    <g transform="translate(22, 268)">
+      <text x="0" y="18" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">INSTANT RHYME SUGGESTIONS FOR &quot;COLD / GOLD&quot;</text>
+      <g transform="translate(0, 32)" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="800">
+        <rect x="0" width="90" height="36" rx="18" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.7"/>
+        <text x="45" y="23" text-anchor="middle" fill="#C8FF00">+ bold</text>
+        <rect x="102" width="90" height="36" rx="18" fill="#C8FF00" fill-opacity="0.18" stroke="#C8FF00" stroke-opacity="0.7"/>
+        <text x="147" y="23" text-anchor="middle" fill="#C8FF00">+ sold</text>
+        <rect x="204" width="90" height="36" rx="18" fill="#00F0FF" fill-opacity="0.16" stroke="#00F0FF" stroke-opacity="0.65"/>
+        <text x="249" y="23" text-anchor="middle" fill="#7CF7FF">+ hold</text>
+        <rect x="306" width="96" height="36" rx="18" fill="#FF2E93" fill-opacity="0.18" stroke="#FF2E93" stroke-opacity="0.65"/>
+        <text x="354" y="23" text-anchor="middle" fill="#FF8AC2">+ mold</text>
+        <rect x="414" width="118" height="36" rx="18" fill="#A855F7" fill-opacity="0.2" stroke="#A855F7" stroke-opacity="0.65"/>
+        <text x="473" y="23" text-anchor="middle" fill="#D8B4FE">+ unfold</text>
+        <rect x="544" width="152" height="36" rx="18" fill="#FF9500" fill-opacity="0.18" stroke="#FF9500" stroke-opacity="0.65"/>
+        <text x="620" y="23" text-anchor="middle" fill="#FDBA74">+ blindfold</text>
+      </g>
+    </g>
+
+    <text x="22" y="366" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">4 bars · 34 syllables · 3 perfect rhymes · 1 internal slant</text>
+  </g>
+
+  <!-- Right: AI Punchline Score Gauge Card (x=792, w=376) -->
+  <g transform="translate(792, 86)">
+    <rect width="376" height="388" rx="20" fill="url(#glass)" stroke="#C8FF00" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="188" y="34" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">AI PUNCHLINE SCORE</text>
+
+    <!-- Animated Circular Ring Gauge (radius 70 => circumference 440) -->
+    <g transform="translate(188, 134)">
+      <circle cx="0" cy="0" r="70" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="14"/>
+      <circle cx="0" cy="0" r="70" fill="none" stroke="url(#ringGrad)" stroke-width="14" stroke-linecap="round" transform="rotate(-90)" class="gauge-arc" filter="url(#glow)"/>
+      <text x="0" y="6" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="40" font-weight="900">87</text>
+      <text x="0" y="28" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">OUT OF 100</text>
+    </g>
+
+    <!-- 3 Sub-Scores -->
+    <g transform="translate(26, 232)" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+      <text x="0" y="14" fill="#B4ADC9">Wordplay</text><text x="324" y="14" text-anchor="end" fill="#FF8AC2" font-weight="800">91</text>
+      <rect y="20" width="324" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.1"/><rect y="20" width="295" height="6" rx="3" fill="#FF2E93"/>
+
+      <text x="0" y="46" fill="#B4ADC9">Rhyme Density</text><text x="324" y="46" text-anchor="end" fill="#C8FF00" font-weight="800">88</text>
+      <rect y="52" width="324" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.1"/><rect y="52" width="285" height="6" rx="3" fill="#C8FF00"/>
+
+      <text x="0" y="78" fill="#B4ADC9">Cadence</text><text x="324" y="78" text-anchor="end" fill="#00F0FF" font-weight="800">82</text>
+      <rect y="84" width="324" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.1"/><rect y="84" width="265" height="6" rx="3" fill="#00F0FF"/>
+    </g>
+
+    <rect x="26" y="334" width="324" height="38" rx="19" fill="#C8FF00"/>
+    <text x="188" y="358" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="13" font-weight="900">Export Verse as Bar Card</text>
+  </g>
+
+  <!-- Floating Dock with Cypher Active -->
+  <g transform="translate(270, 492)">
+    <rect width="660" height="50" rx="25" fill="#140E28" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="54" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Studio</text>
+    <text x="146" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Shows</text>
+    <text x="236" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Vault</text>
+    <text x="326" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Game</text>
+    <text x="415" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Versus</text>
+    <rect x="460" y="6" width="94" height="38" rx="19" fill="#C8FF00"/>
+    <text x="507" y="30" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Cypher</text>
+    <text x="600" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Slang</text>
+  </g>
+</svg>

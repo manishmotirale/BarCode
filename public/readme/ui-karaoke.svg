@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="BARCODE Fullscreen Kinetic Karaoke Mode with word-by-word Acid Lime fill sweep, beat-reactive aura, and live plus-minus 0.5s sync tuner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05030B"/>
+      <stop offset="50%" stop-color="#140929"/>
+      <stop offset="100%" stop-color="#05030B"/>
+    </linearGradient>
+    <radialGradient id="beatPulse" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#05030B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limeHalo" cx="50%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#C8FF00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05030B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="55%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#C8FF00"/>
+    </linearGradient>
+    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Word-by-word karaoke sweep clips for 3 cycling bars (4s each over 12s) -->
+    <clipPath id="sweep1">
+      <rect x="120" y="190" width="0" height="90">
+        <animate attributeName="width" values="0;960;960;0;0" keyTimes="0;0.28;0.33;0.34;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="sweep2">
+      <rect x="120" y="190" width="0" height="90">
+        <animate attributeName="width" values="0;0;960;960;0;0" keyTimes="0;0.335;0.61;0.66;0.67;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="sweep3">
+      <rect x="120" y="190" width="0" height="90">
+        <animate attributeName="width" values="0;0;960;960;0" keyTimes="0;0.665;0.94;0.99;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .aura { animation: beatThump 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .scene1 { animation: sc1 12s ease-in-out infinite; }
+    .scene2 { animation: sc2 12s ease-in-out infinite; }
+    .scene3 { animation: sc3 12s ease-in-out infinite; }
+    .eq1 { animation: eq 0.65s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq2 { animation: eq 0.8s ease-in-out 0.15s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq3 { animation: eq 0.6s ease-in-out 0.3s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eq4 { animation: eq 0.75s ease-in-out 0.45s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .prog-fill { animation: pFill 12s linear infinite; transform-box: fill-box; transform-origin: left; }
+    @keyframes beatThump { 0%,100% { transform: scale(0.95); opacity: 0.72; } 35% { transform: scale(1.07); opacity: 1; } }
+    @keyframes sc1 { 0%,30% { opacity:1; } 33%,97% { opacity:0; } 100% { opacity:1; } }
+    @keyframes sc2 { 0%,31% { opacity:0; } 34%,63% { opacity:1; } 66%,100% { opacity:0; } }
+    @keyframes sc3 { 0%,64% { opacity:0; } 67%,97% { opacity:1; } 100% { opacity:0; } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.28); } 50% { transform: scaleY(1); } }
+    @keyframes pFill { 0% { transform: scaleX(0.08); } 100% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="500" rx="24" fill="url(#bg)"/>
+  <g class="aura">
+    <ellipse cx="600" cy="256" rx="480" ry="200" fill="url(#beatPulse)"/>
+    <ellipse cx="600" cy="256" rx="340" ry="130" fill="url(#limeHalo)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="498" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top HUD -->
+  <g transform="translate(30, 24)">
+    <!-- Track pill -->
+    <rect width="290" height="46" rx="23" fill="#150F2B" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.15"/>
+    <circle cx="25" cy="23" r="14" fill="#FF2E93"/>
+    <circle cx="25" cy="23" r="4" fill="#06040D"/>
+    <text x="50" y="21" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800">Khatta Flow</text>
+    <text x="50" y="37" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Seedhe Maut · Fullscreen</text>
+
+    <!-- Live Sync Tuning Pill -->
+    <rect x="752" y="5" width="174" height="36" rx="18" fill="#150F2B" fill-opacity="0.88" stroke="#00F0FF" stroke-opacity="0.55"/>
+    <text x="778" y="28" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="900">-</text>
+    <text x="839" y="27" text-anchor="middle" fill="#F7F6FF" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="800">±0.5s  +0.0s</text>
+    <text x="904" y="28" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="900">+</text>
+
+    <!-- Shortcut hint -->
+    <rect x="940" y="5" width="200" height="36" rx="18" fill="#C8FF00" fill-opacity="0.14" stroke="#C8FF00" stroke-opacity="0.5"/>
+    <text x="1040" y="27" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">SWIPE UP · PRESS [F]</text>
+  </g>
+
+  <!-- ==================== 3 CYCLING KARAOKE LYRIC SCENES ==================== -->
+  <!-- Scene 1 -->
+  <g class="scene1" text-anchor="middle">
+    <text x="600" y="156" fill="#FFFFFF" fill-opacity="0.28" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="28" font-weight="800">Instrumental Intro · Beat Drop</text>
+    <!-- Base dim white text -->
+    <text x="600" y="252" fill="#FFFFFF" fill-opacity="0.26" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="52" font-weight="900">Mic pe aag, mera flow hai cold</text>
+    <!-- Word-by-word Acid Lime sweep overlay -->
+    <g clip-path="url(#sweep1)">
+      <text x="600" y="252" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="52" font-weight="900" filter="url(#neon)">Mic pe aag, mera flow hai cold</text>
+    </g>
+    <text x="600" y="332" fill="#FFFFFF" fill-opacity="0.34" font-family="'Segoe UI', system-ui, sans-serif" font-size="27" font-weight="700">Har bar mein raaz, har line mein gold</text>
+  </g>
+
+  <!-- Scene 2 -->
+  <g class="scene2" text-anchor="middle">
+    <text x="600" y="156" fill="#FFFFFF" fill-opacity="0.28" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="28" font-weight="800">Mic pe aag, mera flow hai cold</text>
+    <text x="600" y="252" fill="#FFFFFF" fill-opacity="0.26" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="48" font-weight="900">Har bar mein raaz, har line mein gold</text>
+    <g clip-path="url(#sweep2)">
+      <text x="600" y="252" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="48" font-weight="900" filter="url(#neon)">Har bar mein raaz, har line mein gold</text>
+    </g>
+    <text x="600" y="332" fill="#FFFFFF" fill-opacity="0.34" font-family="'Segoe UI', system-ui, sans-serif" font-size="27" font-weight="700">Gali se uthke, ab stage pe naam</text>
+  </g>
+
+  <!-- Scene 3 -->
+  <g class="scene3" text-anchor="middle">
+    <text x="600" y="156" fill="#FFFFFF" fill-opacity="0.28" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="28" font-weight="800">Har bar mein raaz, har line mein gold</text>
+    <text x="600" y="252" fill="#FFFFFF" fill-opacity="0.26" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="50" font-weight="900">Gali se uthke, ab stage pe naam</text>
+    <g clip-path="url(#sweep3)">
+      <text x="600" y="252" fill="#C8FF00" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="50" font-weight="900" filter="url(#neon)">Gali se uthke, ab stage pe naam</text>
+    </g>
+    <text x="600" y="332" fill="#FFFFFF" fill-opacity="0.34" font-family="'Segoe UI', system-ui, sans-serif" font-size="27" font-weight="700">Shabdon ka khel, yeh mera kaam</text>
+  </g>
+
+  <!-- Bottom Beat Equalizer & Progress Bar -->
+  <g transform="translate(80, 418)">
+    <g transform="translate(0, -14)">
+      <rect x="0" y="4" width="6" height="28" rx="3" fill="#FF2E93" class="eq1"/>
+      <rect x="11" y="0" width="6" height="32" rx="3" fill="#C8FF00" class="eq2"/>
+      <rect x="22" y="6" width="6" height="26" rx="3" fill="#00F0FF" class="eq3"/>
+      <rect x="33" y="2" width="6" height="30" rx="3" fill="#A855F7" class="eq4"/>
+    </g>
+    <rect x="64" y="4" width="912" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="64" y="4" width="912" height="8" rx="4" fill="url(#prog)" class="prog-fill"/>
+    <text x="64" y="34" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">01:22 · LIVE SYNC</text>
+    <text x="976" y="34" text-anchor="end" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="11.5">03:42</text>
+
+    <g transform="translate(1000, -14)">
+      <rect x="0" y="2" width="6" height="30" rx="3" fill="#A855F7" class="eq4"/>
+      <rect x="11" y="6" width="6" height="26" rx="3" fill="#00F0FF" class="eq3"/>
+      <rect x="22" y="0" width="6" height="32" rx="3" fill="#C8FF00" class="eq2"/>
+      <rect x="33" y="4" width="6" height="28" rx="3" fill="#FF2E93" class="eq1"/>
+    </g>
+  </g>
+</svg>

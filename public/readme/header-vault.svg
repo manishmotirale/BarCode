@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="The Vault">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090614"/>
+      <stop offset="55%" stop-color="#140D2A"/>
+      <stop offset="100%" stop-color="#090614"/>
+    </linearGradient>
+    <radialGradient id="ig" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090614" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2E93" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2E93" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="hc"><rect width="1200" height="104" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .hb { animation: beat 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; } @keyframes beat { 0%,100% { transform: scale(1); } 25% { transform: scale(1.18); } 45% { transform: scale(0.96); } 65% { transform: scale(1.12); } }
+    .sweep { animation: swX 4.2s linear infinite; }
+    .eqA { animation: eq 0.8s ease-in-out 0.0s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eqB { animation: eq 0.7s ease-in-out 0.16s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eqC { animation: eq 0.9s ease-in-out 0.32s infinite; transform-box: fill-box; transform-origin: bottom; }
+    .eqD { animation: eq 0.75s ease-in-out 0.48s infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes swX { 0% { transform: translateX(-280px); } 100% { transform: translateX(1240px); } }
+    @keyframes eq { 0%,100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#hc)">
+    <rect width="1200" height="104" fill="url(#bg)"/>
+    <rect width="1200" height="104" fill="url(#dots)"/>
+    <circle cx="56" cy="52" r="90" fill="url(#ig)"/>
+    <rect x="0" y="101" width="260" height="3" fill="url(#lineG)" class="sweep"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="102" rx="19" fill="none" stroke="#FF2E93" stroke-opacity="0.35" stroke-width="1.4"/>
+
+  <!-- Left Animated Icon Tile -->
+  <g transform="translate(24, 20)">
+    <rect width="64" height="64" rx="16" fill="#0E0920" stroke="#FF2E93" stroke-opacity="0.6" stroke-width="1.5"/>
+    <g class="hb"><path d="M32 48s-17-10.5-17-22a9.5 9.5 0 0 1 17-6.2A9.5 9.5 0 0 1 49 26c0 11.5-17 22-17 22z" fill="#FF2E93"/></g>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="110" y="51" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="30" font-weight="900" letter-spacing="-0.4">The <tspan fill="#FF2E93">Vault</tspan></text>
+  <text x="110" y="76" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="12.5">Double-tap any lyric or press [L] for a neon heart burst · Filterable masonry wall &amp; instant card export</text>
+
+  <!-- Right Live Equalizer + Tag Pill -->
+  <g transform="translate(1018, 28)">
+    <rect width="156" height="48" rx="14" fill="#0C081B" stroke="#FF2E93" stroke-opacity="0.35"/>
+    <g transform="translate(14, 12)">
+      <rect x="0" y="4" width="4" height="20" rx="2" fill="#FF2E93" class="eqA"/>
+      <rect x="7" y="0" width="4" height="24" rx="2" fill="#F7F6FF" class="eqB"/>
+      <rect x="14" y="6" width="4" height="18" rx="2" fill="#FF2E93" class="eqC"/>
+      <rect x="21" y="2" width="4" height="22" rx="2" fill="#FF2E93" class="eqD"/>
+    </g>
+    <text x="98" y="28" text-anchor="middle" fill="#FF2E93" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="800">04 · SAVED BARS</text>
+  </g>
+</svg>

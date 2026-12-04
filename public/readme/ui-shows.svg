@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="BARCODE Indian Rap Shows 3-level drill-down hub featuring Legacy, MTV Hustle Seasons 1 to 5, and Red Bull 64 Bars India Seasons 1 to 4">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1534" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0B081B" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8FF00"/><stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2E93"/><stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9500"/><stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .lvl1 { animation: l1 12s ease-in-out infinite; }
+    .lvl2 { animation: l2 12s ease-in-out infinite; }
+    .lvl3 { animation: l3 12s ease-in-out infinite; }
+    .play-pulse { animation: pul 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes l1 { 0%,30% { stroke-opacity: 0.95; } 36%,96% { stroke-opacity: 0.2; } 100% { stroke-opacity: 0.95; } }
+    @keyframes l2 { 0%,30% { stroke-opacity: 0.2; } 35%,64% { stroke-opacity: 0.95; } 70%,100% { stroke-opacity: 0.2; } }
+    @keyframes l3 { 0%,64% { stroke-opacity: 0.2; } 69%,97% { stroke-opacity: 0.95; } 100% { stroke-opacity: 0.2; } }
+    @keyframes pul { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="558" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Top Breadcrumb Bar -->
+  <g transform="translate(32, 20)">
+    <text x="0" y="28" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="22" font-weight="900">Indian Rap <tspan fill="#00F0FF">Shows</tspan></text>
+    <rect x="466" y="4" width="670" height="36" rx="18" fill="#0A0718" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <text x="492" y="27" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">1. All Seasons</text>
+    <text x="616" y="27" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="13">→</text>
+    <text x="642" y="27" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">2. Season Roster &amp; Anthems</text>
+    <text x="852" y="27" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="13">→</text>
+    <text x="876" y="27" fill="#FF79BA" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800">3. Artist Album + Studio Play</text>
+  </g>
+
+  <!-- Animated Travelling Dots between the 3 Drill-Down Panels -->
+  <path d="M396 276 L418 276" stroke="#C8FF00" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <path d="M782 276 L804 276" stroke="#00F0FF" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <circle r="4" fill="#C8FF00" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M394 276 L420 276"/></circle>
+  <circle r="4" fill="#00F0FF" filter="url(#glow)"><animateMotion dur="2s" begin="0.8s" repeatCount="indefinite" path="M780 276 L806 276"/></circle>
+
+  <!-- ==================== PANEL 1: LEVEL 1 ALL SEASONS (x=32, w=364) ==================== -->
+  <g transform="translate(32, 76)">
+    <rect width="364" height="398" rx="20" fill="url(#glass)" stroke="#C8FF00" stroke-width="2" class="lvl1"/>
+    <rect x="20" y="18" width="136" height="24" rx="12" fill="#C8FF00" fill-opacity="0.16"/>
+    <text x="88" y="34" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LEVEL 1 · SHOWS</text>
+
+    <!-- Show 1: Legacy -->
+    <g transform="translate(20, 58)">
+      <rect width="324" height="96" rx="15" fill="#100B24" stroke="#C8FF00" stroke-opacity="0.6"/>
+      <rect x="12" y="14" width="68" height="68" rx="12" fill="url(#p1)"/>
+      <text x="46" y="55" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">2026</text>
+      <text x="94" y="36" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="17" font-weight="900">LEGACY</text>
+      <text x="94" y="56" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11">Raftaar &amp; KR$NA · 2026</text>
+      <text x="94" y="76" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Flagship Battle Season</text>
+    </g>
+
+    <!-- Show 2: MTV Hustle -->
+    <g transform="translate(20, 168)">
+      <rect width="324" height="96" rx="15" fill="#100B24" stroke="#FF2E93" stroke-opacity="0.6"/>
+      <rect x="12" y="14" width="68" height="68" rx="12" fill="url(#p2)"/>
+      <text x="46" y="55" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">S1–S5</text>
+      <text x="94" y="36" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="17" font-weight="900">MTV Hustle</text>
+      <text x="94" y="56" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="11">Seasons 1–5 · 2019–2026</text>
+      <text x="94" y="76" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Squad Bosses &amp; Season Anthems</text>
+    </g>
+
+    <!-- Show 3: Red Bull 64 Bars -->
+    <g transform="translate(20, 278)">
+      <rect width="324" height="96" rx="15" fill="#100B24" stroke="#FF9500" stroke-opacity="0.6"/>
+      <rect x="12" y="14" width="68" height="68" rx="12" fill="url(#p3)"/>
+      <text x="46" y="55" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">64B</text>
+      <text x="94" y="36" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">Red Bull 64 Bars</text>
+      <text x="94" y="56" fill="#FDBA74" font-family="ui-monospace, Consolas, monospace" font-size="11">India S1–S4 · 2022–2026</text>
+      <text x="94" y="76" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5">Uncut 64-bar studio performances</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 2: LEVEL 2 ROSTER & ANTHEMS (x=418, w=364) ==================== -->
+  <g transform="translate(418, 76)">
+    <rect width="364" height="398" rx="20" fill="url(#glass)" stroke="#00F0FF" stroke-width="2" class="lvl2"/>
+    <rect x="20" y="18" width="168" height="24" rx="12" fill="#00F0FF" fill-opacity="0.16"/>
+    <text x="104" y="34" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LEVEL 2 · ROSTER</text>
+
+    <text x="20" y="68" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">In-Season Artist Chips</text>
+    <!-- Artist Chips -->
+    <g transform="translate(20, 82)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">
+      <rect width="98" height="30" rx="15" fill="#00F0FF"/>
+      <text x="49" y="19" text-anchor="middle" fill="#06040D">MC Square</text>
+      <rect x="106" width="96" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="154" y="19" text-anchor="middle" fill="#F7F6FF">Paradox</text>
+      <rect x="210" width="114" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="267" y="19" text-anchor="middle" fill="#F7F6FF">King · Bella</text>
+      <rect y="38" width="108" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="54" y="57" text-anchor="middle" fill="#F7F6FF">Panther</text>
+      <rect x="116" y="38" width="100" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="166" y="57" text-anchor="middle" fill="#F7F6FF">Gravity</text>
+      <rect x="224" y="38" width="100" height="30" rx="15" fill="#FF2E93" fill-opacity="0.2" stroke="#FF2E93" stroke-opacity="0.6"/>
+      <text x="274" y="57" text-anchor="middle" fill="#FF8AC2">+24 more</text>
+    </g>
+
+    <text x="20" y="182" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">Season Anthems</text>
+    <g transform="translate(20, 198)">
+      <rect width="324" height="54" rx="13" fill="#0E0A20" stroke="#00F0FF" stroke-opacity="0.5"/>
+      <circle cx="26" cy="27" r="14" fill="#00F0FF"/><polygon points="23,21 23,33 32,27" fill="#06040D"/>
+      <text x="52" y="24" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800">Ram Ram · Season Anthem</text>
+      <text x="52" y="42" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Synced LRC · 1-Tap Decode</text>
+
+      <rect y="64" width="324" height="54" rx="13" fill="#0E0A20" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <circle cx="26" cy="91" r="14" fill="#FF2E93"/><polygon points="23,85 23,97 32,91" fill="#F7F6FF"/>
+      <text x="52" y="88" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800">Jaadugar · Finale Set</text>
+      <text x="52" y="106" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Full Audio · Rhyme Graph</text>
+
+      <rect y="128" width="324" height="54" rx="13" fill="#0E0A20" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <circle cx="26" cy="155" r="14" fill="#A855F7"/><polygon points="23,149 23,161 32,155" fill="#F7F6FF"/>
+      <text x="52" y="152" fill="#F7F6FF" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800">64 Bars Cypher Cut</text>
+      <text x="52" y="170" fill="#B4ADC9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Uncut 1-Take Breakdown</text>
+    </g>
+  </g>
+
+  <!-- ==================== PANEL 3: LEVEL 3 ARTIST DISCOGRAPHY + STUDIO PLAY (x=804, w=364) ==================== -->
+  <g transform="translate(804, 76)">
+    <rect width="364" height="398" rx="20" fill="url(#glass)" stroke="#FF2E93" stroke-width="2" class="lvl3"/>
+    <rect x="20" y="18" width="194" height="24" rx="12" fill="#FF2E93" fill-opacity="0.18"/>
+    <text x="117" y="34" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LEVEL 3 · DISCOGRAPHY</text>
+
+    <!-- Artist Header -->
+    <g transform="translate(20, 56)">
+      <rect width="324" height="84" rx="15" fill="#100B24" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <circle cx="42" cy="42" r="28" fill="url(#p2)"/>
+      <text x="42" y="49" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">MS</text>
+      <text x="84" y="36" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">MC Square</text>
+      <text x="84" y="56" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11">Season Winner · Live Catalog</text>
+    </g>
+
+    <!-- Live Tracklist -->
+    <g transform="translate(20, 156)" font-family="'Segoe UI', system-ui, sans-serif">
+      <rect width="324" height="44" rx="11" fill="#C8FF00" fill-opacity="0.14" stroke="#C8FF00" stroke-opacity="0.6"/>
+      <text x="16" y="27" fill="#C8FF00" font-size="13.5" font-weight="800">01  Ram Ram (Season Cut)</text>
+      <text x="308" y="27" text-anchor="end" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11">3:12</text>
+
+      <rect y="54" width="324" height="44" rx="11" fill="#0E0A20" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="16" y="81" fill="#E8E4F8" font-size="13.5" font-weight="700">02  Naina Ki Talwar</text>
+      <text x="308" y="81" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">2:58</text>
+
+      <rect y="108" width="324" height="44" rx="11" fill="#0E0A20" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="16" y="135" fill="#E8E4F8" font-size="13.5" font-weight="700">03  Hustle Finale Freestyle</text>
+      <text x="308" y="135" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="11">3:44</text>
+    </g>
+
+    <!-- Pulsing CTA Button -->
+    <g transform="translate(20, 326)">
+      <g class="play-pulse">
+        <rect width="324" height="48" rx="24" fill="#C8FF00" filter="url(#glow)"/>
+        <text x="162" y="30" text-anchor="middle" fill="#06040D" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="14" font-weight="900">▶  Play &amp; Decode in Studio</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Floating Dock with Shows Active -->
+  <g transform="translate(270, 492)">
+    <rect width="660" height="50" rx="25" fill="#140E28" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="54" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Studio</text>
+    <rect x="100" y="6" width="92" height="38" rx="19" fill="#C8FF00"/>
+    <text x="146" y="30" text-anchor="middle" fill="#06040D" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="900">Shows</text>
+    <text x="236" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Vault</text>
+    <text x="326" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Game</text>
+    <text x="415" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Versus</text>
+    <text x="506" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Cypher</text>
+    <text x="600" y="30" text-anchor="middle" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Slang</text>
+  </g>
+</svg>

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="BARCODE animated system architecture pipeline showing live data packets flowing from Search through multi-catalog loading, deterministic phonetics, Studio stage, and server-side AI waterfall">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06040D"/>
+      <stop offset="50%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#06040D"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1334" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0C081B" stop-opacity="0.96"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .n1 { animation: np 8s ease-in-out 0.0s infinite; }
+    .n2 { animation: np 8s ease-in-out 1.2s infinite; }
+    .n3 { animation: np 8s ease-in-out 2.4s infinite; }
+    .n4 { animation: np 8s ease-in-out 3.6s infinite; }
+    .n5 { animation: np 8s ease-in-out 4.8s infinite; }
+    .n6 { animation: np 8s ease-in-out 5.8s infinite; }
+    .n7 { animation: np 8s ease-in-out 6.4s infinite; }
+    .n8 { animation: np 8s ease-in-out 7.0s infinite; }
+    .dash { stroke-dasharray: 7 7; animation: dFlow 1.6s linear infinite; }
+    @keyframes np { 0%,78%,100% { stroke-opacity: 0.38; } 12%,24% { stroke-opacity: 1; } }
+    @keyframes dFlow { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="540" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="540" rx="24" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="538" rx="23" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <text x="32" y="38" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="18" font-weight="900">End-to-End Streaming &amp; Intelligence Pipeline</text>
+  <rect x="854" y="18" width="314" height="26" rx="13" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.6"/>
+  <text x="1011" y="35" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">LIVE DATA FLOW · SERVER-SIDE ROUTES</text>
+
+  <!-- ==================== ANIMATED CONNECTOR PATHS ==================== -->
+  <g fill="none" stroke-width="2.4" class="dash">
+    <!-- Top spine: Search -> songs/search -> songs/load -> Phonetics -> Studio -->
+    <path d="M214 148 L254 148" stroke="#C8FF00"/>
+    <path d="M466 148 L506 148" stroke="#00F0FF"/>
+    <path d="M718 148 L758 148" stroke="#A855F7"/>
+    <path d="M970 148 C1018 148 1034 218 960 258" stroke="#FF2E93"/>
+    <!-- Studio Stage down to 3 On-Demand Branch APIs -->
+    <path d="M510 318 C360 326 230 342 204 388" stroke="#FF2E93"/>
+    <path d="M600 328 L600 388" stroke="#00F0FF"/>
+    <path d="M690 318 C840 326 970 342 996 388" stroke="#A855F7"/>
+  </g>
+
+  <!-- Moving Glowing Neon Data Packets -->
+  <circle r="4.5" fill="#C8FF00" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M214 148 L254 148"/></circle>
+  <circle r="4.5" fill="#00F0FF" filter="url(#glow)"><animateMotion dur="2s" begin="0.5s" repeatCount="indefinite" path="M466 148 L506 148"/></circle>
+  <circle r="4.5" fill="#A855F7" filter="url(#glow)"><animateMotion dur="2s" begin="1.0s" repeatCount="indefinite" path="M718 148 L758 148"/></circle>
+  <circle r="4.5" fill="#FF2E93" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.4s" repeatCount="indefinite" path="M970 148 C1018 148 1034 218 960 258"/></circle>
+  <circle r="4.5" fill="#FF2E93" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.3s" repeatCount="indefinite" path="M510 318 C360 326 230 342 204 388"/></circle>
+  <circle r="4.5" fill="#00F0FF" filter="url(#glow)"><animateMotion dur="2.2s" begin="0.9s" repeatCount="indefinite" path="M600 328 L600 388"/></circle>
+  <circle r="4.5" fill="#A855F7" filter="url(#glow)"><animateMotion dur="2.6s" begin="1.5s" repeatCount="indefinite" path="M690 318 C840 326 970 342 996 388"/></circle>
+
+  <!-- ==================== TOP ROW NODES (y=80, h=136) ==================== -->
+  <!-- Node 1: Search Bar -->
+  <g transform="translate(32, 80)">
+    <rect width="182" height="136" rx="18" fill="url(#glass)" stroke="#C8FF00" stroke-width="1.8" class="n1"/>
+    <circle cx="34" cy="34" r="14" fill="#C8FF00" fill-opacity="0.16" stroke="#C8FF00"/>
+    <circle cx="33" cy="33" r="5" fill="none" stroke="#C8FF00" stroke-width="1.8"/><line x1="37" y1="37" x2="40" y2="40" stroke="#C8FF00" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="58" y="39" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800">01 · INPUT</text>
+    <text x="18" y="74" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">Search Bar</text>
+    <text x="18" y="96" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Any song or artist</text>
+    <text x="18" y="114" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Desi · Punjabi · Global</text>
+  </g>
+
+  <!-- Node 2: /api/songs/search -->
+  <g transform="translate(254, 80)">
+    <rect width="212" height="136" rx="18" fill="url(#glass)" stroke="#00F0FF" stroke-width="1.8" class="n2"/>
+    <rect x="16" y="18" width="144" height="22" rx="11" fill="#00F0FF" fill-opacity="0.16"/>
+    <text x="88" y="33" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">/api/songs/search</text>
+    <text x="16" y="68" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">Multi-Catalog Search</text>
+    <text x="16" y="90" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">iTunes IN + US · Discography</text>
+    <text x="16" y="108" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">LRCLIB + yt-search fallback</text>
+  </g>
+
+  <!-- Node 3: /api/songs/load -->
+  <g transform="translate(506, 80)">
+    <rect width="212" height="136" rx="18" fill="url(#glass)" stroke="#A855F7" stroke-width="1.8" class="n3"/>
+    <rect x="16" y="18" width="132" height="22" rx="11" fill="#A855F7" fill-opacity="0.2"/>
+    <text x="82" y="33" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">/api/songs/load</text>
+    <text x="16" y="68" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">Audio + Synced LRC</text>
+    <text x="16" y="90" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Duration-matched YouTube</text>
+    <text x="16" y="108" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">+ timestamped vocal lines</text>
+  </g>
+
+  <!-- Node 4: Phonetic & Rhyme Engine -->
+  <g transform="translate(758, 80)">
+    <rect width="212" height="136" rx="18" fill="url(#glass)" stroke="#FF2E93" stroke-width="1.8" class="n4"/>
+    <rect x="16" y="18" width="150" height="22" rx="11" fill="#FF2E93" fill-opacity="0.18"/>
+    <text x="91" y="33" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">src/lib/analysis/</text>
+    <text x="16" y="68" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="15" font-weight="900">Phonetic Engine</text>
+    <text x="16" y="90" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">EN G2P · Devanagari · Hinglish</text>
+    <text x="16" y="108" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Multis · Internal · Slant (&lt;5ms)</text>
+  </g>
+
+  <!-- ==================== CENTRAL HUB: BARCODE STUDIO STAGE (y=244, h=86) ==================== -->
+  <g transform="translate(242, 244)">
+    <rect width="716" height="86" rx="22" fill="#18122E" stroke="#C8FF00" stroke-width="2.2" class="n5" filter="url(#glow)"/>
+    <text x="358" y="36" text-anchor="middle" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="21" font-weight="900">BAR<tspan fill="#C8FF00">CODE</tspan> Studio Stage</text>
+    <text x="358" y="62" text-anchor="middle" fill="#C8FF00" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">Bi-Directional LRC Sync · Flow Map · Fullscreen Karaoke · Vault · 1080×1920 Bar Cards</text>
+  </g>
+
+  <!-- ==================== BOTTOM ROW: 3 ON-DEMAND ROUTES (y=388, h=124) ==================== -->
+  <!-- Branch 1: /api/analyze/bar -->
+  <g transform="translate(32, 388)">
+    <rect width="348" height="124" rx="18" fill="url(#glass)" stroke="#FF2E93" stroke-width="1.8" class="n6"/>
+    <rect x="18" y="16" width="152" height="22" rx="11" fill="#FF2E93" fill-opacity="0.18"/>
+    <text x="94" y="31" text-anchor="middle" fill="#FF8AC2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">/api/analyze/bar</text>
+    <text x="330" y="31" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">ON TAP / LANG</text>
+    <text x="18" y="64" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">Smart OpenRouter AI Waterfall</text>
+    <text x="18" y="86" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Live free-model pool (Gemma 4 · Nemotron)</text>
+    <text x="18" y="105" fill="#6EE7B7" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Server + localStorage cache · Cooldown failover</text>
+  </g>
+
+  <!-- Branch 2: /api/slang/lookup -->
+  <g transform="translate(426, 388)">
+    <rect width="348" height="124" rx="18" fill="url(#glass)" stroke="#00F0FF" stroke-width="1.8" class="n7"/>
+    <rect x="18" y="16" width="152" height="22" rx="11" fill="#00F0FF" fill-opacity="0.16"/>
+    <text x="94" y="31" text-anchor="middle" fill="#00F0FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">/api/slang/lookup</text>
+    <text x="330" y="31" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">ON SLANG TAP</text>
+    <text x="18" y="64" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">Contextual Slang Dictionary</text>
+    <text x="18" y="86" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Instant pop-over definitions &amp; rap references</text>
+    <text x="18" y="105" fill="#7CF7FF" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Auto-saved locally to /slang glossary</text>
+  </g>
+
+  <!-- Branch 3: /api/artwork -->
+  <g transform="translate(820, 388)">
+    <rect width="348" height="124" rx="18" fill="url(#glass)" stroke="#A855F7" stroke-width="1.8" class="n8"/>
+    <rect x="18" y="16" width="118" height="22" rx="11" fill="#A855F7" fill-opacity="0.2"/>
+    <text x="77" y="31" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="800">/api/artwork</text>
+    <text x="330" y="31" text-anchor="end" fill="#766F8E" font-family="ui-monospace, Consolas, monospace" font-size="10">ON TRACK LOAD</text>
+    <text x="18" y="64" fill="#F7F6FF" font-family="'Segoe UI Black', system-ui, sans-serif" font-size="16" font-weight="900">CORS-Safe Auto-Theme Proxy</text>
+    <text x="18" y="86" fill="#B4ADC9" font-family="'Segoe UI', system-ui, sans-serif" font-size="12">Allowlisted image proxy → 3-colour extraction</text>
+    <text x="18" y="105" fill="#D8B4FE" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Morphs glow, progress &amp; Bar Card palettes</text>
+  </g>
+</svg>

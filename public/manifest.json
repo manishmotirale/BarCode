@@ -1,0 +1,23 @@
+{
+  "name": "BARCODE — Decode the Bars",
+  "short_name": "BARCODE",
+  "description": "Drop a rap song, vibe to synced lyrics, and decode every bar in Hinglish.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06040D",
+  "theme_color": "#06040D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
